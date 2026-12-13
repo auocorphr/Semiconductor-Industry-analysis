@@ -1,0 +1,99 @@
+{
+  "issue": 17,
+  "date": "2026-12-13",
+  "headline": "高盛、摩根大通在台積電暫停對中國出貨先進晶圓後仍維持 3,300 元目標價，高盛估 12 月營收約 5,730 億元；CPO 方面，上詮把擴產預算加到 33.3 億元、明年主推 6.4T 光纖陣列，三星公布光引擎 2027 量產、2029 提供完整 CPO 代工封裝的路線圖。",
+  "items": [
+    {
+      "date": "2026-12-13",
+      "category": "台積電",
+      "title": "華南投顧：2,000 元是「甜甜價」",
+      "url": "https://www.ctee.com.tw/news/20261213700015-430201",
+      "summary": "以明年共識 EPS 約 150 元、20 倍本益比推算約 3,000 元；提醒盯供應鏈庫存是否異常增加、預付款是否下降。"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "台積電",
+      "title": "外資：暫停對中國出貨影響屬暫時性",
+      "url": "https://udn.com/news/story/7251/9935347",
+      "summary": "高盛、摩根大通維持目標價 3,300 元；高盛估 12 月、明年 1 月營收約 5,730 億、6,010 億元；摩根大通初估 2027 年營收年增 35–40%；法說會 1 月 14 日。"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "台積電",
+      "title": "中芯共同創辦人：陸廠落後台積電五、六年",
+      "url": "https://www.ctee.com.tw/news/20261212700093-439901",
+      "summary": "謝志峰稱差距由鼎盛時約一年擴大到五、六年，設備進口限制是主因之一。"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "台積電",
+      "title": "台積電 ADR 週五反彈 2.07%",
+      "url": "https://hollowpointtrading.substack.com/p/mu-intc-and-tsm-one-chip-stock-held",
+      "summary": "收 330.97 美元，一週累計跌 7.66%。"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "CPO",
+      "title": "上詮擴產預算加到 33.3 億元",
+      "url": "https://www.ftnn.com.tw/news/604520",
+      "summary": "已向逾 5 家客戶送 CPO 樣品；6.4T FAU 2027 年成主力、2028 年推 12.8T 以上；新設備 2027Q3–2028Q2 進駐，新廠區 2028–2029 年分階段量產。"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "CPO",
+      "title": "三星公布光引擎路線圖",
+      "url": "https://wisevoter.com/world/2026/12/12/samsung-optical-engine-market-entry-2027",
+      "summary": "2027 年熱壓接合、2028 年混合銅接合、2029 年提供完整 CPO 製造與封裝服務；原型 7 通道合計 224 Gbps、3.85 pJ/bit；TrendForce 估 2028 年光引擎出貨約 6,290 萬顆。"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "CPO",
+      "title": "聚積切入 AI 光通訊與 Micro LED 光互連",
+      "url": "https://jpozo.substack.com/p/pozos-photonics-intelligence-briefing-a79",
+      "summary": "規劃 NPO 用 TIA 與 VCSEL 驅動 IC，1.6T／3.2T NPO 預期 2027 下半年到 2028 年量產；Micro LED 光互連 2027 年第三季概念驗證、2029–2030 年量產。"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "CPO",
+      "title": "Graphcore 創辦人成立光互連新創 Samna",
+      "url": "https://jpozo.substack.com/p/pozos-photonics-intelligence-briefing-a79",
+      "summary": "用光學加 CMOS 連接單一 pod 內超過 1,000 顆 AI 晶片，2027 年初募 A 輪。"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "供應鏈",
+      "title": "東京威力成立先進封裝專案組織",
+      "url": "https://ad-hoc-news.de/boerse/news/corporate-news/tokyo-electron-aktie-schafft-neue-einheiten-fuer-advanced-packaging/70667307",
+      "summary": "「One TEL Advanced Package Project」與 DMS 部門 2027 年 1 月 1 日生效；未揭露投資金額。"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "供應鏈",
+      "title": "美國對背面供電等技術實施全球許可",
+      "url": "https://jpozo.substack.com/p/pozos-photonics-intelligence-briefing-a79",
+      "summary": "聯邦公報 2026-25447 號，涵蓋大型氦冷凍系統、低溫 EDA 軟體、超穩定共振腔與背面供電技術。"
+    }
+  ],
+  "unverified": [
+    "聚積的 Micro LED 光互連時程為公司自述，原始報導（DIGITIMES）本次無法直接開啟，依光子週報轉述。",
+    "三星光引擎尚未公布客戶。"
+  ],
+  "implications": [
+    {
+      "title": "CPO：Micro LED 光互連開始有台灣 IC 夥伴",
+      "body": "聚積把 Micro LED 光互連概念驗證定在 2027 年第三季，公司若要卡位發光陣列與巨量轉移製程，2027 上半年前需有可送樣的陣列並找驅動 IC 夥伴（推論）。"
+    },
+    {
+      "title": "CPO：FAU 擴產帶出玻璃精密加工需求",
+      "body": "上詮 33.3 億元擴產、6.4T FAU 明年放量，光纖陣列的玻璃 V 槽與蓋板加工可能出現產能缺口，具大尺寸玻璃加工經驗的廠商可洽談代工試樣（推論）。"
+    }
+  ],
+  "next": [
+    "三星 12 月 14 日 IEDM 正式發表後是否揭露客戶",
+    "NDAA／MATCH Act 能否在國會休會前重新表決",
+    "德州州長 12 月 24 日前是否核准 JETI",
+    "背面供電出口許可細則對設備與 EDA 的影響",
+    "台積電 12 月營收與 1 月 14 日法說會資本支出",
+    "上詮 6.4T FAU 客戶驗證進度"
+  ]
+}
