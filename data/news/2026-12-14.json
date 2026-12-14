@@ -1,0 +1,68 @@
+{
+  "issue": 18,
+  "date": "2026-12-14",
+  "headline": "TrendForce 統計台積電第三季晶圓代工市占創新高到 74%、營收 467 億美元，摩根大通估台積電 2027 年資本支出 800–850 億美元；CPO 方面，亞光以玻璃模造、V-groove、微透鏡陣列切入 CPO 光學元件並已送樣，訊芯 NPO／CPO 光模組小量出貨、預計 2027 下半年放量。",
+  "items": [
+    {
+      "date": "2026-12-14",
+      "category": "台積電",
+      "title": "TrendForce：台積電第三季市占 74% 創新高",
+      "url": "https://taipeitimes.com/News/biz/archives/2026/12/14/2003869401",
+      "summary": "市占由 72.5% 升到 74%，營收 467.0 億美元、季增 16.2%；三星 5.4%、中芯 5.1%；預期第四季 5／4 奈米維持滿載，8 吋產能結構性吃緊。"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "台積電",
+      "title": "熊本機場聯絡鐵道 2034 年度通車",
+      "url": "https://udn.com/news/story/6811/9937578",
+      "summary": "全長約 6.8 公里，終點為台積電熊本廠附近的肥後大津站；經費逾 600 億日圓，明年開工。"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "台積電",
+      "title": "摩根大通估 2027 年資本支出 800–850 億美元",
+      "url": "https://money.udn.com/money/story/5612/9935057",
+      "summary": "年內不排除上修，內部估甚至 900 億美元；營收年增 35–40%；關注資本支出或財測是否下修、英特爾追趕與美國 BIS 限制。"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "台積電",
+      "title": "台積電在 IEDM 發表 A14 論文",
+      "url": "https://chipdispatch.com/articles/tsmc-s-a14-pushes-density-gains-past-the-transistor-gate",
+      "summary": "「A14 CMOS NanoFlex Pro」平台，第二代奈米片電晶體，鎖定 HPC、AI 與手機 SoC；報導未給具體數字。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "CPO",
+      "title": "亞光切入 CPO 光學元件",
+      "url": "https://www.ctee.com.tw/news/20261214700166-439901",
+      "summary": "精密玻璃模造、V-groove、微透鏡陣列（MLA）與光學整合；與台、日、美客戶開發認證，多在試產送樣，數量數百到數千顆。"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "CPO",
+      "title": "訊芯：CPO 產品 2027 下半年放量",
+      "url": "https://ec.ltn.com.tw/article/paper/1781934",
+      "summary": "800G、1.6T 量產；NPO、CPO 光模組已送樣雲端業者並小量出貨；2027 年在越南建線補足 RDL；估 2027 年 OCS 市場約 4 萬台。"
+    }
+  ],
+  "unverified": [],
+  "implications": [
+    {
+      "title": "CPO 玻璃光學件競爭者變多",
+      "body": "光學鏡頭廠也帶著玻璃模造、V-groove 與微透鏡陣列進場；公司若做玻璃光波導或光纖對位用玻璃件，差異化應放在大尺寸玻璃加工與面板級 TGV／RDL。"
+    },
+    {
+      "title": "光模組廠缺 RDL 能力",
+      "body": "訊芯要另建 RDL 產線，顯示光模組後段需要黃光、薄膜這類製程，這是面板廠的強項，可作為 RDL 代工或技術合作的切入點。"
+    }
+  ],
+  "next": [
+    "三星 IEDM 光引擎正式發表內容與客戶",
+    "NDAA／MATCH Act 休會前能否表決；美國商務部長 12 月 17 日聽證",
+    "德州州長 12 月 24 日前是否核准 JETI",
+    "美光財報對 HBM 與封裝需求的說法",
+    "台積電 12 月營收與 1 月 14 日法說會資本支出",
+    "上詮 6.4T FAU、亞光 CPO 元件客戶驗證進度"
+  ]
+}
