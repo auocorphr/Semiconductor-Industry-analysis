@@ -1,0 +1,87 @@
+{
+  "issue": 19,
+  "date": "2026-12-15",
+  "headline": "SemiAnalysis 估 2030 年 CoWoS-L 將占全球 2.5D 封裝需求 77%（英特爾 EMIB-T 約 17%），台積電先進封裝整體市占約八成；CPO 方面，Lambda 上線首個大規模 CPO 網路、串連逾 1 萬顆 Blackwell Ultra GPU，日月光透露 CPO 洽談客戶已超過三家。",
+  "items": [
+    {
+      "date": "2026-12-14",
+      "category": "台積電",
+      "title": "SemiAnalysis：2030 年 CoWoS-L 占 2.5D 封裝 77%",
+      "url": "https://finance.technews.tw/2026/12/14/tsmc-set-to-be-major-beneficiary-of-trend-toward-larger-ai-chips",
+      "summary": "2023 年台積電 CoWoS 產能 98% 是 CoWoS-S，2030 年可能降到約 3%；2030 年 2.5D 需求中 CoWoS-L 77%、英特爾 EMIB-T 約 17%、CoWoS-S 與 CoWoS-R 合計不到 5%。"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "台積電",
+      "title": "台積電先進封裝 2030 年市占約八成",
+      "url": "https://money.udn.com/money/story/5607/9940244",
+      "summary": "經濟日報引 SemiAnalysis：含 CoWoS-S 等其他製程，台積電整體先進封裝市占約 80%，大幅領先英特爾與三星。"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "CPO",
+      "title": "光焱推出 CPO 雷射測試光源",
+      "url": "https://www.mirrormedia.mg/external/setn_1955838",
+      "summary": "Insertion 3 系列把矽光子檢測延伸到切割後測試與可靠度驗證；前三季半導體檢測營收占比 44.6%。引 TrendForce：CPO＋NPO 市場由 2025 年約 1 億美元增到 2030 年逾 390 億美元，單顆光子 IC 完整測試可能超過 100 秒。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "CPO",
+      "title": "Lambda 上線首個大規模 CPO 網路",
+      "url": "https://wisevoter.com/world/ca/qc/2026/12/14/lambda-co-packaged-optics-quebec-deployment",
+      "summary": "魁北克園區用輝達矽光子交換器（144 埠 × 800Gb/s、液冷、18 個可拆外部光源）串連逾 1 萬顆 Blackwell Ultra GPU；光學元件溫度中位數 36°C，可插拔光模組為 51°C。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "CPO",
+      "title": "日月光：CPO 洽談客戶超過三家",
+      "url": "https://www.ctee.com.tw/news/20261214700223-439901",
+      "summary": "除已公開合作的輝達外，其他客戶專案也在推進；維持 2027 年 CPO 營收至少 5 億美元目標。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "CPO",
+      "title": "成大與聯電簽矽光子產學合作",
+      "url": "https://www.cdns.com.tw/articles/1505381",
+      "summary": "三項研究：鈮酸鋰薄膜（TFLN）低損耗被動元件與蝕刻、碳化矽中介層的熱與光電特性、矽光子 PDK 優化。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "供應鏈",
+      "title": "京元電 11 月營收 44.70 億元",
+      "url": "https://www.ctee.com.tw/news/20261214700223-439901",
+      "summary": "年增 35.77%、連兩個月創新高；前 11 月 423.72 億元、年增 33.75%；美系外資估 2027 年首季營收季增 15%。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "供應鏈",
+      "title": "TRUMPF 擴大 Eindhoven 據點",
+      "url": "https://jpozo.substack.com/p/pozos-photonics-intelligence-briefing-b06",
+      "summary": "ASML 的 EUV 光源夥伴預計 12–18 個月內再招 600–700 人；EUV 部門年營收增 9% 到 7.91 億歐元。"
+    }
+  ],
+  "unverified": [],
+  "implications": [
+    {
+      "title": "CPO 進入萬顆 GPU 規模部署",
+      "body": "封測廠 CPO 客戶增加，光引擎後段封裝需求會外溢；公司可用玻璃光波導、光纖對位玻璃件或面板級 RDL 爭取第二來源角色。"
+    },
+    {
+      "title": "CoWoS-L 成主流，玻璃載板需求放大",
+      "body": "2030 年 CoWoS-L 占 77%，加上 CoPoS 用玻璃當載板，面板級大尺寸玻璃加工與 TGV 是公司最直接的對口能力。"
+    },
+    {
+      "title": "CPO 測試是量產瓶頸",
+      "body": "單顆光子 IC 測試超過 100 秒，測試治具、光學對位與可靠度驗證需求會增加（推論）。"
+    }
+  ],
+  "next": [
+    "NDAA／MATCH Act 年底前能否重新表決；美國商務部長聽證",
+    "德州州長 12 月 24 日前是否核准 JETI",
+    "美光財報對 HBM 與封裝需求的說法",
+    "台積電 12 月營收與 1 月 14 日法說會資本支出",
+    "三星 IEDM 光引擎發表後的客戶與量產細節",
+    "日月光 CPO 新客戶；上詮 6.4T FAU、亞光 CPO 元件驗證",
+    "台積電玻璃基板試產線夥伴與規格"
+  ]
+}
