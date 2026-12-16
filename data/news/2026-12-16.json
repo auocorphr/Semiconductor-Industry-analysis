@@ -1,0 +1,100 @@
+{
+  "issue": 20,
+  "date": "2026-12-16",
+  "headline": "德州州長宣布台積電選定布拉索斯郡投資 226 億美元建新廠（第一期 2,099 個職缺、州補助逾 2.61 億美元）；美國眾議院 NDAA 程序表決再度失敗，MATCH Act 年底前過關機會大減；CPO 方面，閎康導入 200Gbps/lane 光電測試，美銀稱 Coherent 2027 年產能已幾乎訂滿。",
+  "items": [
+    {
+      "date": "2026-12-15",
+      "category": "台積電",
+      "title": "台積電選定德州布拉索斯郡，投資 226 億美元",
+      "url": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county",
+      "summary": "第一期 2,099 個職缺；德州企業基金 3,148.5 萬美元、德州半導體創新基金 2.3 億美元，並符合 JETI 資格。郡政府通過談判授權協議，州文件提議約 3,200 英畝建至少一座晶圓廠；製程與時程未公布，郡稅減免最快 1 月底表決。"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "台積電",
+      "title": "台積電先進封裝台美兩地擴產",
+      "url": "https://udn.com/news/story/7240/9940078",
+      "summary": "台南 AP8 為 2026–2027 年 CoWoS-L 擴產主力；嘉義 AP7 二期導入 SoIC 與 CoPoS，目標 2028 年底量產；2026 年資本預算 600–640 億美元，約 10–20% 用於先進封裝、測試與光罩。"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "台積電",
+      "title": "美國眾議院 NDAA 程序表決 212 比 216 失敗",
+      "url": "https://rollcall.com/2026/12/15/ndaa-stumbles-again-in-house-jeopardizing-65-year-streak",
+      "summary": "4 名共和黨議員倒戈，部分議員提議 1 月再議；夾帶的 MATCH Act（限制對中設備銷售）跟著停擺。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "CPO",
+      "title": "閎康攜是德科技建矽光子驗證服務鏈",
+      "url": "https://udn.com/news/story/7240/9939346",
+      "summary": "導入光波元件分析儀，建置光發射器／接收器統包測試，達 200Gbps/lane；量測插入損耗、偏振相關損耗、回波損耗、S 參數、眼圖與誤碼率，並結合材料與失效分析。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "CPO",
+      "title": "美銀調升 Marvell、Coherent 為買進",
+      "url": "https://coinalertnews.com/news/2026/12/14/bofa-upgrades-marvell-coherent",
+      "summary": "Marvell 目標價 200 美元；Coherent 目標價 240→325 美元，2027 年產能已幾乎訂滿、客戶下單到 2028 年。理由是銅轉光、800G／1.6T 普及與加速器間 scale-up 光互連。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "CPO",
+      "title": "輝達仍持有 Coherent 全部 778.8 萬股",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/coherent-real-loser-nvidia-filing-155428019.html",
+      "summary": "3 月以每股 256.80 美元、約 20 億美元入股，9 月底市值 22.4 億美元；同期也入股 Lumentum，以股權綁住雷射與光元件供應。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "供應鏈",
+      "title": "日月光取得高雄路科土地使用權擴先進封裝",
+      "url": "https://www.cna.com.tw/news/afe/202612140235.aspx",
+      "summary": "約 3.12 億元、5.6 萬平方公尺（約 1.69 萬坪）；路竹廠一期 11 月啟用、二期動工，規劃投資約 1,000 億元。"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "供應鏈",
+      "title": "矽品向竑騰取得設備約 10 億元；檳城廠務工程 5.42 億元",
+      "url": "https://www.cna.com.tw/news/afe/202612153007.aspx",
+      "summary": "矽品 7/29–12/15 共取得 62 批設備約 10.0 億元；馬來西亞檳城子公司廠務工程 5.42 億元，契約至 2027 年 8 月。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "供應鏈",
+      "title": "設備股因 MATCH Act 下跌",
+      "url": "https://247wallst.com/investing/2026/12/15/asml-and-lam-research-stock-fall-as-congress-moves-to-curb-chip-equipment-sales-to-china",
+      "summary": "眾議院規則委員會 8 比 3 通過 NDAA 規則後，ASML 跌 3.16%、Lam 4.21%、KLA 4.79%、應材 4.07%；隔天院會程序表決失敗。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "公司",
+      "title": "公司出售桃園龜山剩餘土地 27.37 億元",
+      "url": "",
+      "summary": "董事會通過出售約 4,147 坪土地給電子紙廠元太（擴大林口廠區），處分利益約 17.53 億元；今年第 5 筆廠房或土地出售，合計近 763 億元。"
+    }
+  ],
+  "unverified": [],
+  "implications": [
+    {
+      "title": "CPO 驗證服務在台灣成形",
+      "body": "閎康 200G 光電測試、光焱雷射測試光源、旺矽 CPO 測試系統陸續到位；公司若做玻璃光波導或光纖對位玻璃件，可先委託第三方實驗室取得損耗數據，縮短客戶認證。"
+    },
+    {
+      "title": "封測廠持續加碼，需要第二來源",
+      "body": "日月光／矽品擴地、買設備，CPO 客戶已超過三家；面板級 RDL 與玻璃載板的第二來源需求增加（推論）。"
+    },
+    {
+      "title": "美國擴產不改 CoPoS 在台灣",
+      "body": "德州新址與亞利桑那封裝廠擴大美國產能，但 CoPoS 量產仍在嘉義 AP7 二期（2028 年底目標），公司的主要窗口仍在台灣。"
+    }
+  ],
+  "next": [
+    "美光 12 月 17 日財報對 HBM 與封裝需求的說法",
+    "NDAA 是否 1 月重提；MATCH Act 是否另案推動",
+    "德州 JETI 正式簽署、布拉索斯郡稅減免表決（1 月底）與新廠製程",
+    "台積電 12 月營收（1 月 10 日前）與 1 月 14 日法說會資本支出",
+    "三星光引擎客戶；日月光 CPO 新客戶；上詮 6.4T FAU、亞光 CPO 元件驗證",
+    "台積電玻璃基板試產線夥伴與規格"
+  ]
+}

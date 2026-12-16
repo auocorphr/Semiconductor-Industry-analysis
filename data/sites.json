@@ -117,6 +117,15 @@
     "sources": ["vlsi-cowos", "trendforce-osat"]
   },
   {
+    "id": "us-tx-brazos", "name": "德州布拉索斯郡新廠", "company": "台積電", "country": "美國", "region": "美洲", "type": "晶圓廠",
+    "lat": 30.63, "lng": -96.33,
+    "nodes": [], "category": "先進製程",
+    "status": "規劃", "start": "",
+    "capacity": "",
+    "notes": "2026-12-15 德州州長宣布：投資 226 億美元，第一期 2,099 個職缺，州補助逾 2.61 億美元（TEF 3,148.5 萬＋TSIF 2.3 億美元），符合 JETI 資格；州文件提議約 3,200 英畝建至少一座晶圓廠，製程與時程未公布。",
+    "sources": ["texas-gov-brazos", "kbtx-brazos"]
+  },
+  {
     "id": "jp-kumamoto", "name": "熊本 JASM", "company": "台積電（合資）", "country": "日本", "region": "亞洲（台灣以外）", "type": "晶圓廠",
     "lat": 32.880, "lng": 130.820,
     "nodes": ["12 奈米", "16 奈米", "28 奈米", "3 奈米"], "category": "成熟／特殊製程",

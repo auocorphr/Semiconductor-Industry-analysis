@@ -217,5 +217,17 @@
     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868958",
     "date": "2026-12-06",
     "tier": "公司與新聞"
+  },
+  "texas-gov-brazos": {
+    "title": "德州州長辦公室：台積電選定布拉索斯郡擴廠",
+    "url": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county",
+    "date": "2026-12-15",
+    "tier": "公司與新聞"
+  },
+  "kbtx-brazos": {
+    "title": "KBTX：布拉索斯郡通過與台積電談判協議",
+    "url": "https://www.kbtx.com/2026/12/15/gov-abbott-announces-tsmc-has-selected-brazos-county-commissioners-approve-agreement-negotiate/",
+    "date": "2026-12-15",
+    "tier": "公司與新聞"
   }
 }
