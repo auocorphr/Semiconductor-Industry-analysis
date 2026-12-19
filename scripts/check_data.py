@@ -32,6 +32,10 @@ for d in idx.get("issues", []):
         if it.get("category") not in cats:
             errors.append(f"data/news/{d}.json 第 {i+1} 則 category 必須是 {sorted(cats)}")
 
+for d in idx.get("pinned", []):
+    if d not in idx.get("issues", []):
+        errors.append(f"news/index.json 的 pinned 列了 {d}，但 issues 裡沒有這一期")
+
 src = load(root / "sources.json") or {}
 for s in load(root / "sites.json") or []:
     for sid in s.get("sources", []):

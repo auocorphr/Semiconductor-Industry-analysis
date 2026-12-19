@@ -48,7 +48,7 @@ python3 -m http.server 8000
 | `data/company.json` | 公司現況、切入點評分（fit／value 為 0–100）、風險、追蹤清單 |
 | `data/skills.json` | 技能津貼頁的大類、單一技能、說明與 104 搜尋關鍵字（kw）（技能 id 請勿更改，分享連結與瀏覽器裡的勾選都靠 id 對應） |
 | `data/sources.json` | 來源清單，其他檔案用 id 引用 |
-| `data/news/` | 每日情報，一期一個檔案，`index.json` 列出所有期數 |
+| `data/news/` | 每日情報，一期一個檔案，`index.json` 列出所有期數；只保留最新 `keep`（5）期，加上 `pinned` 列出的永久保存期數 |
 
 ### 新增一期每日情報
 
@@ -57,7 +57,8 @@ python3 scripts/new_issue.py 2026-12-07   # 建立空白檔並登記到 index.js
 # 編輯 data/news/2026-12-07.json，category 只能是「台積電」「CPO」「供應鏈」「公司」（CPO＝共同封裝光學、矽光子、光引擎、雷射、光纖對位等光互連消息）
 # 更新 data/meta.json 的 updated
 python3 scripts/check_data.py             # 檢查格式
-git add data && git commit -m "第 2 期情報" && git push
+python3 scripts/prune_news.py   # 只留最新 5 期＋釘選（--dry-run 先看；--pin 日期 釘選）
+git add -A data && git commit -m "第 2 期情報" && git push
 ```
 
 ### 新增一個基地到地圖

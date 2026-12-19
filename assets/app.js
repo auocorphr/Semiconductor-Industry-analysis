@@ -534,7 +534,8 @@
   }
 
   /* ---------- News ---------- */
-  function renderNews(issues) {
+  function renderNews(issues, pinned = []) {
+    const pins = new Set(pinned);
     issues.sort((a, b) => b.date.localeCompare(a.date));
     const state = { cats: new Set(NEWS_CATS), q: '', cur: issues[0]?.date };
     $('#cat-chips').innerHTML = NEWS_CATS.map((c) => `<button class="chip" aria-pressed="true" data-cat="${c}">${c}</button>`).join(' ');
@@ -544,7 +545,7 @@
       <div class="small">${esc(it.summary)}</div></div></div>`;
 
     function nav() {
-      $('#issue-nav').innerHTML = issues.map((is) => `<button data-d="${is.date}" class="${!state.q && is.date === state.cur ? 'active' : ''}">第 ${is.issue} 期<small>${is.date}</small></button>`).join('');
+      $('#issue-nav').innerHTML = issues.map((is) => `<button data-d="${is.date}" class="${!state.q && is.date === state.cur ? 'active' : ''}">${pins.has(is.date) ? '📌 ' : ''}第 ${is.issue} 期<small>${is.date}${pins.has(is.date) ? '・永久保存' : ''}</small></button>`).join('');
     }
     function body() {
       const q = state.q.toLowerCase();
@@ -677,7 +678,7 @@
       renderCPO(cpo, sources);
       renderTalent(talent, sources);
       renderSkills(skills);
-      renderNews(issues);
+      renderNews(issues, newsIdx.pinned || []);
       renderSources(sources);
     } catch (err) {
       console.error(err);
