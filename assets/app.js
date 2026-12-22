@@ -406,7 +406,9 @@
   function renderSkills(d) {
     const ids = new Set(d.groups.flatMap((g) => g.skills.map((s) => s.id)));
     const total = ids.size;
-    let picks = new Set(store.get('allowance-picks', []));
+    // 已被新技能取代的舊 id，自動換成新 id，舊的勾選與分享連結才不會遺失
+    const current = (id) => d.replaced?.[id] || id;
+    let picks = new Set(store.get('allowance-picks', []).map(current));
     let custom = store.get('allowance-custom', []); // [{ id, g, name }]
     let info = store.get('allowance-info', {});
     let preview = null; // 檢視別人分享的結果時唯讀，不動自己的資料
@@ -527,7 +529,7 @@
       // 相容舊格式 [大類, 名稱]
       const pc = cust.map((x) => Array.isArray(x) ? x[1] : x).filter((x) => typeof x === 'string' && x.trim())
         .map((x, i) => ({ id: 'c-share' + i, name: x.slice(0, 40) }));
-      const pk = new Set([...code.split(',').filter((id) => ids.has(id)), ...pc.map((x) => x.id)]);
+      const pk = new Set([...code.split(',').map(current).filter((id) => ids.has(id)), ...pc.map((x) => x.id)]);
       setPreview({ picks: pk, custom: pc, info: { who: dec(who) } });
     };
     fillInfo(); draw();
