@@ -1,6 +1,297 @@
 {
- "lede": "請主管從 66 項先進封裝關鍵技能中，勾選「願意提供津貼加碼」的技能。技能分成 7 大類，每項都附 104 人力銀行的相關職缺搜尋；清單沒有的技能，可在最下方「其他」區自行新增。勾選完可匯出 Excel 或列印。",
+ "lede": "請主管從 104 項先進封裝與光電關鍵技能中，勾選「願意提供津貼加碼」的技能。技能分成 12 大類，每項都附 104 人力銀行的相關職缺搜尋；清單沒有的技能，可在最下方「其他」區自行新增。勾選完可匯出 Excel 或列印。",
  "groups": [
+  {
+   "name": "先進封裝",
+   "skills": [
+    {
+     "id": "laser-mod",
+     "name": "雷射改質",
+     "en": "Laser Modification",
+     "desc": "透過雷射處理玻璃，配合後續通孔製程",
+     "kw": "雷射 玻璃 製程"
+    },
+    {
+     "id": "metallization",
+     "name": "金屬化",
+     "en": "Metallization",
+     "desc": "於玻璃通孔及基板表面形成導電金屬層",
+     "kw": "金屬化 製程"
+    },
+    {
+     "id": "electroless",
+     "name": "化學鍍",
+     "en": "Electroless Plating",
+     "desc": "不使用外加電流進行金屬沉積",
+     "kw": "化學鍍"
+    },
+    {
+     "id": "sap",
+     "name": "半加成法",
+     "en": "SAP",
+     "desc": "用於細線路銅導體製作",
+     "kw": "SAP 載板 製程"
+    },
+    {
+     "id": "tgv-fill",
+     "name": "玻璃通孔填銅",
+     "en": "TGV Copper Filling",
+     "desc": "以電鍍把玻璃通孔填滿銅，避免空洞",
+     "kw": "電鍍 填孔"
+    },
+    {
+     "id": "glass-etch",
+     "name": "玻璃蝕刻成孔",
+     "en": "Glass Etching",
+     "desc": "雷射改質後以化學蝕刻擴孔成形",
+     "kw": "玻璃 蝕刻"
+    }
+   ]
+  },
+  {
+   "name": "高速電子",
+   "skills": [
+    {
+     "id": "bert",
+     "name": "位元錯誤率測試",
+     "en": "BER / BERT（Bit Error Rate / Bit Error Rate Tester）",
+     "desc": "量測高速光電通訊鏈路的資料傳輸錯誤率",
+     "kw": "BERT 高速 測試"
+    },
+    {
+     "id": "eye-diagram",
+     "name": "眼圖量測",
+     "en": "Eye Diagram",
+     "desc": "用示波器評估高速訊號品質",
+     "kw": "眼圖 高速"
+    },
+    {
+     "id": "serdes",
+     "name": "高速介面設計",
+     "en": "SerDes",
+     "desc": "高速序列傳輸介面的電路設計",
+     "kw": "SerDes"
+    },
+    {
+     "id": "rf-meas",
+     "name": "高頻量測",
+     "en": "RF / VNA",
+     "desc": "用網路分析儀量測高頻 S 參數",
+     "kw": "高頻 量測"
+    },
+    {
+     "id": "hs-pcb",
+     "name": "高速電路板設計",
+     "en": "High-Speed PCB",
+     "desc": "高速訊號走線與疊構設計",
+     "kw": "高速 PCB 設計"
+    }
+   ]
+  },
+  {
+   "name": "光學設計",
+   "skills": [
+    {
+     "id": "opt-coupling",
+     "name": "光學耦合",
+     "en": "Optical Coupling",
+     "desc": "將光源產生的光有效導入光纖或光學元件，提升耦合效率",
+     "kw": "光學 耦合"
+    },
+    {
+     "id": "fdtd",
+     "name": "時域有限差分法",
+     "en": "FDTD（Finite-Difference Time-Domain）",
+     "desc": "透過數值模擬分析光波在不同材料及微結構中的傳播行為",
+     "kw": "FDTD"
+    },
+    {
+     "id": "mode-match",
+     "name": "模態匹配",
+     "en": "Mode Matching",
+     "desc": "優化不同光學元件間的光場分布匹配，降低耦合損耗",
+     "kw": "光學 模態"
+    },
+    {
+     "id": "beam-shaping",
+     "name": "光束整形",
+     "en": "Beam Shaping",
+     "desc": "調整光束形狀、發散角及能量分布，提高光學傳輸效率",
+     "kw": "光束 整形"
+    },
+    {
+     "id": "opt-sim",
+     "name": "光學模擬",
+     "en": "Optical Simulation",
+     "desc": "使用 Zemax、Lumerical 等工具進行光學設計、光場分析及效能驗證",
+     "kw": "光學模擬"
+    },
+    {
+     "id": "microlens",
+     "name": "微透鏡設計",
+     "en": "Microlens",
+     "desc": "設計微小透鏡，協助聚光與耦合",
+     "kw": "微透鏡"
+    },
+    {
+     "id": "stray-light",
+     "name": "雜散光分析",
+     "en": "Stray Light Analysis",
+     "desc": "找出並降低非預期的光線干擾",
+     "kw": "雜散光"
+    }
+   ]
+  },
+  {
+   "name": "光學封裝／產品",
+   "skills": [
+    {
+     "id": "cpo",
+     "name": "共封裝光學",
+     "en": "CPO（Co-Packaged Optics）",
+     "desc": "將光學引擎與高速電子晶片整合於封裝系統，縮短高速電訊號傳輸距離",
+     "kw": "CPO 光學"
+    },
+    {
+     "id": "opt-pkg",
+     "name": "光學封裝",
+     "en": "Optical Packaging",
+     "desc": "整合光源、接收器、光纖及電子元件，確保模組性能與可靠度",
+     "kw": "光學 封裝"
+    },
+    {
+     "id": "siph-pkg",
+     "name": "矽光子封裝",
+     "en": "Silicon Photonics Packaging",
+     "desc": "將矽光子元件與光纖、電子晶片整合封裝，屬可延伸尋才的相關技術",
+     "kw": "矽光子 封裝"
+    },
+    {
+     "id": "opt-test",
+     "name": "光學測試",
+     "en": "Optical Testing",
+     "desc": "量測光功率、耦合效率、插入損耗及光電轉換特性",
+     "kw": "光學測試"
+    },
+    {
+     "id": "dfm",
+     "name": "可製造性設計",
+     "en": "DFM（Design for Manufacturing）",
+     "desc": "在產品設計階段考量製程能力、組裝效率及量產良率",
+     "kw": "DFM"
+    },
+    {
+     "id": "insertion-loss",
+     "name": "光學插入損耗",
+     "en": "Insertion Loss",
+     "desc": "量測光訊號通過元件或傳輸鏈路後的能量損失",
+     "kw": "Insertion Loss"
+    },
+    {
+     "id": "return-loss",
+     "name": "光學回波損耗",
+     "en": "Optical Return Loss",
+     "desc": "評估光學介面反射所造成的回傳光功率",
+     "kw": "Return Loss"
+    },
+    {
+     "id": "fau",
+     "name": "光纖陣列組裝",
+     "en": "FAU（Fiber Array Unit）",
+     "desc": "多芯光纖的排列、固定與對位",
+     "kw": "光纖陣列"
+    },
+    {
+     "id": "laser-pkg",
+     "name": "雷射光源封裝",
+     "en": "Laser Diode Packaging",
+     "desc": "雷射二極體的固晶、耦光與散熱封裝",
+     "kw": "雷射二極體 封裝"
+    },
+    {
+     "id": "transceiver",
+     "name": "光收發模組開發",
+     "en": "Optical Transceiver",
+     "desc": "光收發模組的設計、組裝與驗證",
+     "kw": "光收發模組"
+    }
+   ]
+  },
+  {
+   "name": "AR 光波導",
+   "skills": [
+    {
+     "id": "diffractive",
+     "name": "繞射光學",
+     "en": "Diffractive Optics",
+     "desc": "利用微結構控制光線的傳播方向及能量分布",
+     "kw": "繞射光學"
+    },
+    {
+     "id": "grating",
+     "name": "光柵設計",
+     "en": "Grating Design",
+     "desc": "設計光柵結構，實現光線耦入、傳播及耦出",
+     "kw": "光柵 設計"
+    },
+    {
+     "id": "opt-efficiency",
+     "name": "光學效率優化",
+     "en": "Optical Efficiency Optimization",
+     "desc": "改善光波導的光傳輸效率、亮度及均勻性",
+     "kw": "光學 效率 優化"
+    },
+    {
+     "id": "active-align",
+     "name": "主動對位",
+     "en": "Active Alignment（AA）",
+     "desc": "透過即時光學量測回饋，調整元件位置以取得最佳光學表現",
+     "kw": "Active Alignment"
+    },
+    {
+     "id": "optomech",
+     "name": "光機設計",
+     "en": "Optomechanical Design",
+     "desc": "整合光學元件與機構設計，確保組裝精度及產品穩定性",
+     "kw": "光機設計"
+    },
+    {
+     "id": "motion-ctrl",
+     "name": "運動控制",
+     "en": "Motion Control",
+     "desc": "控制精密平台的位移、旋轉與定位，支援自動化光學組裝",
+     "kw": "運動控制"
+    },
+    {
+     "id": "align-algo",
+     "name": "對位演算法",
+     "en": "Alignment Algorithm",
+     "desc": "透過演算法計算最佳對位位置，提高組裝精度與效率",
+     "kw": "對位 演算法"
+    },
+    {
+     "id": "opt-calib",
+     "name": "光學校正",
+     "en": "Optical Calibration",
+     "desc": "校正光軸、影像位置、亮度及成像品質",
+     "kw": "光學 校正"
+    },
+    {
+     "id": "nanoimprint",
+     "name": "奈米壓印",
+     "en": "Nanoimprint Lithography",
+     "desc": "以壓印方式製作光波導的微結構",
+     "kw": "奈米壓印"
+    },
+    {
+     "id": "machine-vision",
+     "name": "機器視覺",
+     "en": "Machine Vision",
+     "desc": "用影像辨識定位標記，支援自動對位",
+     "kw": "機器視覺"
+    }
+   ]
+  },
   {
    "name": "製程技術",
    "skills": [

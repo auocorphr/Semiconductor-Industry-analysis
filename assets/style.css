@@ -355,6 +355,7 @@ footer { max-width: 1180px; margin: 0 auto; padding: 24px 16px 40px; color: var(
 .sk-row.on { background: color-mix(in srgb, var(--s2) 8%, var(--surface)); }
 .sk-row input { width: 18px; height: 18px; accent-color: var(--s2); cursor: pointer; }
 .sk-info { display: grid; }
+.sk-en { font-weight: 400; }
 .sk-links { white-space: nowrap; display: inline-flex; gap: 12px; align-items: center; }
 .sk-add { display: flex; gap: 8px; padding: 10px 6px 6px; border-top: 1px dashed var(--border); }
 .sk-other { border: 2px dashed color-mix(in srgb, var(--s2) 45%, var(--border)); }

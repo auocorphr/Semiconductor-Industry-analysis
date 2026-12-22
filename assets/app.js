@@ -436,12 +436,12 @@
           ${preview || !rows.length ? '' : `<button class="link-btn" data-all="${gi}">${n === rows.length ? '取消全選' : '全選本類'}</button>`}</span></h3>
           ${rows.map((s) => `<label class="sk-row ${c.picks.has(s.id) ? 'on' : 'off'}">
             <input type="checkbox" data-id="${esc(s.id)}" ${c.picks.has(s.id) ? 'checked' : ''} ${preview ? 'disabled' : ''}>
-            <span class="sk-info"><b>${esc(s.name)}${s.custom ? ' <span class="badge">自行新增</span>' : ''}</b>${s.desc ? `<span class="small muted">${esc(s.desc)}</span>` : ''}</span>
+            <span class="sk-info"><b>${esc(s.name)}${s.en ? ` <span class="small muted sk-en">${esc(s.en)}</span>` : ''}${s.custom ? ' <span class="badge">自行新增</span>' : ''}</b>${s.desc ? `<span class="small muted">${esc(s.desc)}</span>` : ''}</span>
             <span class="sk-links small"><a href="${job104(s.kw)}" target="_blank" rel="noopener" title="在 104 搜尋：${esc(s.kw)}">104 職缺 ↗</a>
             ${s.custom && !preview ? `<button class="link-btn sk-del" data-del="${esc(s.id)}" title="刪除這個自訂技能">刪除</button>` : ''}</span>
           </label>`).join('')}
-          ${gi === OTHER && !rows.length ? '<p class="small muted" style="margin:4px 0 8px">上面 7 大類沒有的技能，請在下方輸入後按「新增」，會自動勾選。</p>' : ''}
-          ${gi === OTHER && !preview ? `<form class="sk-add"><input type="text" maxlength="40" placeholder="輸入技能名稱，例如：玻璃基板金屬化" aria-label="新增清單沒有的技能"><button class="btn" type="submit">新增</button></form>` : ''}
+          ${gi === OTHER && !rows.length ? `<p class="small muted" style="margin:4px 0 8px">上面 ${OTHER} 大類沒有的技能，請在下方輸入後按「新增」，會自動勾選。</p>` : ''}
+          ${gi === OTHER && !preview ? `<form class="sk-add"><input type="text" maxlength="40" placeholder="輸入技能名稱，例如：量子點塗佈" aria-label="新增清單沒有的技能"><button class="btn" type="submit">新增</button></form>` : ''}
           </div>`;
       }).join('');
     }
@@ -477,8 +477,8 @@
       const q = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
       const today = new Date().toISOString().slice(0, 10);
       const lines = [['主管', c.info.who], ['匯出日期', today], ['勾選數', list.length], [],
-        ['大類', '技能', '說明', '來源', '104 職缺搜尋']];
-      list.forEach((s) => lines.push([s.group, s.name, s.desc || '', s.custom ? '主管自行新增' : '清單', job104(s.kw)]));
+        ['大類', '技能', '英文', '說明', '來源', '104 職缺搜尋']];
+      list.forEach((s) => lines.push([s.group, s.name, s.en || '', s.desc || '', s.custom ? '主管自行新增' : '清單', job104(s.kw)]));
       const blob = new Blob(['﻿' + lines.map((r) => r.map(q).join(',')).join('\r\n')], { type: 'text/csv;charset=utf-8' });
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
