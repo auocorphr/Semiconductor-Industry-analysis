@@ -41,9 +41,9 @@
     },
     {
      "id": "glass-etch",
-     "name": "玻璃蝕刻成孔",
-     "en": "TGV Glass Etching",
-     "desc": "雷射改質後以化學蝕刻擴孔，形成玻璃通孔（TGV）",
+     "name": "玻璃蝕刻成孔（TGV）",
+     "en": "Glass Etching",
+     "desc": "雷射改質後以化學蝕刻擴孔，形成玻璃通孔",
      "kw": "TGV 玻璃"
     }
    ]
