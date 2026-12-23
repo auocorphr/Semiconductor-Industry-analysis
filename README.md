@@ -7,7 +7,7 @@
 | 分頁 | 互動功能 |
 |---|---|
 | 總覽 | 結論、關鍵數字、五個重點、最新一期情報 |
-| 全球產能地圖 | 可縮放地圖；依類型（晶圓廠／先進封裝／公司相關）、地區、狀態篩選；搜尋；點選看產能與來源 |
+| 先進封裝產能地圖 | 可縮放地圖（看台灣／看全球）；依類型（台積電封裝／日月光／矽品／載板廠／公司相關，台積電晶圓廠預設隱藏）、地區、狀態篩選；搜尋；點選看地址、產能與來源；各公司產能一覽表 |
 | 先進封裝 | CoWoS 月產能區間圖、客戶配置、CoPoS 進度 |
 | 供應鏈 | 可篩選、搜尋、排序的上下游廠商表 |
 | 產業價值鏈 | 平面圖／3D 立體圖切換（3D 可旋轉縮放，方塊高度代表切入程度）；上中下游 18 個環節，標出公司切入點與程度；點選看代表廠商與切入理由 |
@@ -42,6 +42,7 @@ python3 -m http.server 8000
 |---|---|
 | `data/meta.json` | 標題、結論、關鍵數字、五個重點、**最後更新日期** |
 | `data/sites.json` | 地圖上的每個基地（座標、製程、狀態、產能、來源） |
+| `data/capacity.json` | 地圖頁下方的各公司產能一覽（先進封裝、IC 載板） |
 | `data/packaging.json` | CoWoS 產能區間、客戶配置、CoPoS 進度 |
 | `data/supply-chain.json` | 供應鏈環節與廠商 |
 | `data/value-chain.json` | 產業價值鏈的環節、代表廠商、切入點對應（entry 對到 company.json 的 entryPoints id） |
@@ -63,10 +64,10 @@ git add -A data && git commit -m "第 2 期情報" && git push
 
 ### 新增一個基地到地圖
 
-在 `data/sites.json` 加一筆，`type` 必須是 `晶圓廠`、`先進封裝` 或 `公司相關`；`sources` 填 `data/sources.json` 裡的 id。
+在 `data/sites.json` 加一筆，`type` 必須是 `台積電封裝`、`日月光`、`矽品`、`載板廠`、`公司相關` 或 `晶圓廠`；`precision` 是 `廠區`（對到廠房）、`門牌`（對到地址附近）或 `大略`（只知道園區或鄉鎮，標點會變虛線），請用實際廠址的座標，不要用鄉鎮中心點；`address` 填地址；`sources` 填 `data/sources.json` 裡的 id。
 
 ## 注意
 
-產能數字多為媒體轉述或法人估計，非台積電官方指引；各來源互有出入時列出區間。「與公司的關聯」與切入點位置為分析判斷。地圖座標為園區層級示意。
+產能數字多為媒體轉述或法人估計，非台積電官方指引；各來源互有出入時列出區間。「與公司的關聯」與切入點位置為分析判斷。地圖座標依官方地址對照 Overture Maps／OpenStreetMap 資料，標「大略位置」者為園區或鄉鎮層級示意。
 
 第三方元件：Leaflet 1.9.4（BSD-2-Clause，`assets/vendor/leaflet`）、three.js r160（MIT，`assets/vendor/three`）；底圖 © OpenStreetMap contributors。

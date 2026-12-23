@@ -18,7 +18,7 @@
       <a class="brand" href="#overview">半導體情報站<small id="updated"></small></a>
       <nav class="tabs" aria-label="主選單">
         <a href="#overview">總覽</a>
-        <a href="#map">全球產能地圖</a>
+        <a href="#map">先進封裝產能地圖</a>
         <a href="#packaging">先進封裝</a>
         <a href="#supply">供應鏈</a>
         <a href="#chain">產業價值鏈</a>
@@ -48,13 +48,14 @@
 
     <!-- 地圖 -->
     <section class="view" id="view-map">
-      <h1>台積電全球產能地圖</h1>
-      <p class="lede">2 奈米、3 奈米與 CoWoS 先進封裝全部在台灣；海外廠以美國的 4/3 奈米和日、德、中的成熟製程為主。點選地圖或清單看各廠細節。</p>
+      <h1>先進封裝產能地圖</h1>
+      <p class="lede">台積電、日月光、矽品的先進封裝據點，加上主要 IC 載板廠。產能集中在台灣：台積電以南科、嘉義為擴產主力，日月光在高雄，矽品在中部，載板廠在桃園與新竹。點選地圖或清單看各廠細節。</p>
       <div class="filters" id="map-filters">
+        <span class="seg-toggle" id="view-toggle" role="group" aria-label="地圖範圍"><button class="chip" aria-pressed="true" data-view="台灣">看台灣</button><button class="chip" aria-pressed="false" data-view="全球">看全球</button></span>
         <span id="type-chips"></span>
         <select id="region-select" aria-label="地區"><option value="">全部地區</option></select>
         <select id="status-select" aria-label="狀態"><option value="">全部狀態</option></select>
-        <input type="search" id="site-search" placeholder="搜尋廠名、製程…" aria-label="搜尋">
+        <input type="search" id="site-search" placeholder="搜尋廠名、地點、技術…" aria-label="搜尋">
       </div>
       <div class="map-wrap">
         <div id="map" role="region" aria-label="產能地圖"></div>
@@ -68,12 +69,17 @@
         <div class="card">
           <h3>注意事項</h3>
           <ul class="plain small">
-            <li>2 奈米產能各家說法不一：自由時報（2026-01-03）稱年內最大月產能 14 萬片；科技新報（2026-09-21）稱 2026 年底約 9 萬片。</li>
-            <li>資本支出：2026 年 1 月法說指引 520 億至 560 億美元，約 10% 至 20% 用於先進封裝；上修至 600 億至 640 億美元的報導未確認為正式指引。</li>
-            <li>海外占比 6% 與 2030 年 12% 至 15% 為 Deluair 分析估計。</li>
-            <li>座標為園區層級示意，非精確廠址。</li>
+            <li>實心標點：依官方地址對到廠區或門牌。虛線標點：只查得到園區或鄉鎮，是大略位置。</li>
+            <li>各廠月產能是財經專欄依無塵室面積推算，台積電沒有公布單廠產能；日月光、矽品與多數載板廠也只公布公司總量或投資額。</li>
+            <li>矽品中山、彰化、新竹等廠，查不到先進封裝分工的公開資料，所以沒有列入。</li>
+            <li>台積電晶圓廠預設隱藏，點「台積電晶圓廠（參考）」可以打開。</li>
+            <li>座標參考 Overture Maps／OpenStreetMap 的建物與地址資料。</li>
           </ul>
         </div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <h2 style="margin-top:0">各公司產能一覽</h2>
+        <div id="capacity-tables"></div>
       </div>
     </section>
 

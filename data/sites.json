@@ -1,88 +1,466 @@
 [
   {
-    "id": "tw-f20", "name": "寶山 Fab 20", "company": "台積電", "country": "台灣", "region": "台灣", "type": "晶圓廠",
-    "lat": 24.775, "lng": 121.020,
-    "nodes": ["2 奈米", "A16"], "category": "先進製程",
-    "status": "量產", "start": "2025Q4",
-    "capacity": "2 奈米合計（含 F22）2026 年底約 9 萬至 14 萬片/月，各家估計不一",
-    "notes": "2 奈米主力；A16 預計 2026H2。",
-    "sources": ["ltn-2nm", "technews-2nm", "digitimes-2nm"]
-  },
-  {
-    "id": "tw-f22", "name": "高雄 Fab 22", "company": "台積電", "country": "台灣", "region": "台灣", "type": "晶圓廠",
-    "lat": 22.727, "lng": 120.297,
-    "nodes": ["2 奈米"], "category": "先進製程",
-    "status": "量產", "start": "2025Q4",
-    "capacity": "與寶山 F20 合計 2 奈米產能",
-    "notes": "與寶山同步擴產 2 奈米。",
-    "sources": ["digitimes-2nm"]
-  },
-  {
-    "id": "tw-f18", "name": "台南 Fab 18", "company": "台積電", "country": "台灣", "region": "台灣", "type": "晶圓廠",
-    "lat": 23.113, "lng": 120.272,
-    "nodes": ["5 奈米", "3 奈米"], "category": "先進製程",
+    "id": "tw-ap1", "name": "新竹 AP1", "company": "台積電", "country": "台灣", "region": "台灣", "type": "台積電封裝",
+    "lat": 24.7777, "lng": 120.9927, "precision": "廠區", "address": "新竹科學園區研新二路 6 號",
+    "nodes": ["InFO", "CoWoS", "測試"], "category": "先進封裝",
     "status": "量產", "start": "",
-    "capacity": "3 奈米約 16 萬至 21 萬片/月",
-    "notes": "部分 4 奈米產能轉為 3 奈米。",
-    "sources": ["technews-2nm"]
+    "capacity": "與 AP2、AP3 合計約 1 萬至 1.5 萬片/月（財經專欄推算，非官方）",
+    "notes": "最早的先進封測據點，目前以成熟封裝、測試與工程驗證為主。",
+    "sources": ["tsmc-fabs", "cnyes-ap-map"]
   },
   {
-    "id": "tw-f15", "name": "台中 Fab 15", "company": "台積電", "country": "台灣", "region": "台灣", "type": "晶圓廠",
-    "lat": 24.212, "lng": 120.617,
-    "nodes": ["7 奈米", "16 奈米", "28 奈米"], "category": "成熟／特殊製程",
+    "id": "tw-ap2", "name": "南科 AP2", "company": "台積電", "country": "台灣", "region": "台灣", "type": "台積電封裝",
+    "lat": 23.1103, "lng": 120.271, "precision": "廠區", "address": "南部科學園區三抱竹路 1 號",
+    "nodes": ["CoWoS", "InFO"], "category": "先進封裝",
     "status": "量產", "start": "",
-    "capacity": "",
-    "notes": "7 至 28 奈米。",
-    "sources": ["blackridge"]
+    "capacity": "與 AP1、AP3 合計約 1 萬至 1.5 萬片/月（財經專欄推算，非官方）",
+    "notes": "南科早期的封測基地，與 Fab 14 同園區。",
+    "sources": ["tsmc-fabs", "cnyes-ap-map"]
   },
   {
-    "id": "tw-f25", "name": "台中 Fab 25", "company": "台積電", "country": "台灣", "region": "台灣", "type": "晶圓廠",
-    "lat": 24.198, "lng": 120.598,
-    "nodes": ["A14"], "category": "先進製程",
-    "status": "興建中", "start": "2028H2",
-    "capacity": "規劃 4 座廠",
-    "notes": "A14 製程，2028 下半年量產。",
-    "sources": ["blackridge"]
-  },
-  {
-    "id": "tw-ap6", "name": "竹南 AP6", "company": "台積電", "country": "台灣", "region": "台灣", "type": "先進封裝",
-    "lat": 24.686, "lng": 120.880,
-    "nodes": ["CoWoS", "SoIC"], "category": "先進封裝",
+    "id": "tw-ap3", "name": "龍潭 AP3", "company": "台積電", "country": "台灣", "region": "台灣", "type": "台積電封裝",
+    "lat": 24.8831, "lng": 121.1852, "precision": "廠區", "address": "桃園市龍潭區龍園六路 101 號",
+    "nodes": ["InFO", "3D IC"], "category": "先進封裝",
     "status": "量產", "start": "",
-    "capacity": "CoWoS 全台合計 2026 年底 11.5 萬至 14 萬片/月",
-    "notes": "既有先進封裝基地。",
-    "sources": ["vlsi-cowos"]
+    "capacity": "與 AP1、AP2 合計約 1 萬至 1.5 萬片/月（財經專欄推算，非官方）",
+    "notes": "與 CoPoS 試產線所在的采鈺龍潭廠同在龍潭科學園區。",
+    "sources": ["tsmc-fabs", "cnyes-ap-map"]
   },
   {
-    "id": "tw-ap8", "name": "台南 AP8", "company": "台積電", "country": "台灣", "region": "台灣", "type": "先進封裝",
-    "lat": 23.098, "lng": 120.285,
-    "nodes": ["CoWoS"], "category": "先進封裝",
-    "status": "量產", "start": "",
-    "capacity": "",
-    "notes": "2024 年以 NT$171.4 億購入群創南科廠房改建。",
-    "sources": ["vlsi-cowos", "ctee-1102"]
-  },
-  {
-    "id": "tw-ap7", "name": "嘉義 AP7", "company": "台積電", "country": "台灣", "region": "台灣", "type": "先進封裝",
-    "lat": 23.468, "lng": 120.300,
-    "nodes": ["CoWoS", "SoIC"], "category": "先進封裝",
-    "status": "興建中", "start": "",
-    "capacity": "",
-    "notes": "CoWoS 擴產主力之一。台積電計畫在台建 13 座先進封測廠。",
-    "sources": ["vlsi-cowos"]
-  },
-  {
-    "id": "tw-longtan", "name": "龍潭 CoPoS 試產線", "company": "台積電", "country": "台灣", "region": "台灣", "type": "先進封裝",
-    "lat": 24.865, "lng": 121.213,
+    "id": "tw-longtan", "name": "龍潭 CoPoS 試產線（采鈺龍潭廠）", "company": "台積電（子公司采鈺）", "country": "台灣", "region": "台灣", "type": "台積電封裝",
+    "lat": 24.8865, "lng": 121.1884, "precision": "廠區", "address": "桃園市龍潭區龍園一路 89 號",
     "nodes": ["CoPoS"], "category": "先進封裝",
-    "status": "試產", "start": "2028–2029（市場預期量產）",
-    "capacity": "試產線；2026 年 2 月主要設備裝機，6 月全線建置",
-    "notes": "「雙線並行」：一條由歐美設備大廠主導，一條導入台灣設備。面板尺寸傳為 510×515 mm。公司最關鍵的觀察點。",
-    "sources": ["ctee-copos", "dqindia", "atlaspcb"]
+    "status": "試產", "start": "2026-06 起進機試產",
+    "capacity": "試產線，未公布產能",
+    "notes": "首批測試設備進駐子公司采鈺的龍潭廠；量產線預計 2028 年底落腳嘉義 AP7，也有報導指最快 2029 年。「雙線並行」：一條由歐美設備大廠主導，一條導入台灣設備。面板尺寸尚未公開證實（傳 310×310 或 510×515 mm）。公司最關鍵的觀察點。",
+    "sources": ["abmedia-copos", "technews-copos", "ctee-copos", "visera-iso"]
+  },
+  {
+    "id": "tw-ap5", "name": "台中 AP5", "company": "台積電", "country": "台灣", "region": "台灣", "type": "台積電封裝",
+    "lat": 24.2151, "lng": 120.617, "precision": "廠區", "address": "中部科學園區科雅西路 5 號",
+    "nodes": ["CoWoS", "CoWoS-L"], "category": "先進封裝",
+    "status": "量產／擴建", "start": "AP5B 預計 2026 年底完成裝機",
+    "capacity": "約 2 萬至 2.5 萬片/月（財經專欄推算，非官方）",
+    "notes": "分 AP5A、AP5B 兩棟，AP5B 已取得使用執照。",
+    "sources": ["tsmc-fabs", "cnyes-ap-map", "vocus-tsmc-build"]
+  },
+  {
+    "id": "tw-ap6", "name": "竹南 AP6", "company": "台積電", "country": "台灣", "region": "台灣", "type": "台積電封裝",
+    "lat": 24.7071, "lng": 120.9072, "precision": "廠區", "address": "苗栗縣竹南鎮科專一路 1 號",
+    "nodes": ["SoIC", "InFO", "CoWoS", "測試"], "category": "先進封裝",
+    "status": "量產", "start": "2023-06",
+    "capacity": "約 1.5 萬至 2 萬片/月（財經專欄推算，非官方）",
+    "notes": "分 AP6A、AP6B、AP6C 三棟；AP6B 擴建於 2026 年 4 月取得使用執照。",
+    "sources": ["tsmc-fabs", "cnyes-ap-map", "vocus-tsmc-build"]
+  },
+  {
+    "id": "tw-ap7", "name": "嘉義 AP7", "company": "台積電", "country": "台灣", "region": "台灣", "type": "台積電封裝",
+    "lat": 23.4739, "lng": 120.3055, "precision": "廠區", "address": "嘉義縣太保市，嘉義科學園區",
+    "nodes": ["WMCM", "CoWoS-L", "SoIC", "CoPoS（規劃）"], "category": "先進封裝",
+    "status": "量產／擴建", "start": "一期 2026 年起量產",
+    "capacity": "約 3.5 萬至 4.5 萬片/月（財經專欄推算，非官方）",
+    "notes": "一期主攻 WMCM 與 CoWoS；二期（P3 至 P5）興建中，導入 SoIC 與 CoPoS，目標 2028 年底量產，2031 年前完成；三期約 198 公頃仍在徵求意見與環評前段。",
+    "sources": ["udn-tsmc-ap", "biggo-ap7", "cnyes-ap-map", "vocus-tsmc-build"]
+  },
+  {
+    "id": "tw-ap8", "name": "南科 AP8", "company": "台積電", "country": "台灣", "region": "台灣", "type": "台積電封裝",
+    "lat": 23.0905, "lng": 120.2768, "precision": "門牌", "address": "台南市新市區環西路一段 3 號（原群創南科四廠）",
+    "nodes": ["CoWoS-L", "CoWoS-S", "SoIC"], "category": "先進封裝",
+    "status": "量產／擴建", "start": "2025 年底投產；P2 2026 年裝機",
+    "capacity": "約 4.5 萬至 5.5 萬片/月（財經專欄推算，非官方）",
+    "notes": "2024 年以 NT$171.4 億購入群創南科四廠改建，是 2026 至 2027 年 CoWoS-L 擴產主力；P2、P3 於南科三期新建。",
+    "sources": ["udn-tsmc-ap", "cnyes-innolux4", "cnyes-ap-map", "vocus-tsmc-build"]
+  },
+  {
+    "id": "us-ap1", "name": "亞利桑那先進封裝廠（AP1）", "company": "台積電", "country": "美國", "region": "美洲", "type": "台積電封裝",
+    "lat": 33.7776, "lng": -112.1622, "precision": "大略", "address": "鳳凰城 5088 W. Innovation Circle 園區內，確切位置未公布",
+    "nodes": ["CoWoS", "3D IC"], "category": "先進封裝",
+    "status": "興建中", "start": "官方：2029 年前；市場推估最快 2028",
+    "capacity": "未公布",
+    "notes": "2026 年初展開初期工程。全區規劃 2 座先進封裝廠；台積電主管 2026 年 4 月表示 2029 年投產。標點放在亞利桑那廠區中心。",
+    "sources": ["yahoo-az-ap", "ctee-az-ap", "tsmc-fabs"]
+  },
+  {
+    "id": "ase-nanzih", "name": "日月光 高雄楠梓廠區", "company": "日月光", "country": "台灣", "region": "台灣", "type": "日月光",
+    "lat": 22.7215, "lng": 120.303, "precision": "廠區", "address": "高雄市楠梓區經三路 26 號，楠梓科技產業園區",
+    "nodes": ["CoWoS", "封裝", "測試"], "category": "先進封裝",
+    "status": "量產／擴建", "start": "K18B：2028Q1 完工",
+    "capacity": "單廠未公布",
+    "notes": "總部與主要生產基地（多棟廠房）。K18 建置首條類 CoWoS-L 產線，目標 2027 年量產；K18B（NT$176 億，先進封裝與終端測試）2028 年第 1 季完工；第三園區（NT$178 億）2028 年第 2 季完工。",
+    "sources": ["ase-sites", "bnext-ase", "moneydj-ase-cowos"]
+  },
+  {
+    "id": "ase-k28", "name": "日月光 K28 廠", "company": "日月光", "country": "台灣", "region": "台灣", "type": "日月光",
+    "lat": 22.7295, "lng": 120.342, "precision": "大略", "address": "高雄市大社區，門牌未公布",
+    "nodes": ["CoWoS"], "category": "先進封裝",
+    "status": "興建中", "start": "預計 2026 年完工",
+    "capacity": "單廠未公布",
+    "notes": "2024 年 10 月動土，擴充 CoWoS 先進封測產能；尚未查到正式啟用的公開消息。",
+    "sources": ["bnext-ase", "technews-k28"]
+  },
+  {
+    "id": "ase-luzhu", "name": "日月光 路竹廠", "company": "日月光", "country": "台灣", "region": "台灣", "type": "日月光",
+    "lat": 22.8453, "lng": 120.251, "precision": "廠區", "address": "高雄市路竹區，南部科學園區高雄園區",
+    "nodes": ["先進封裝"], "category": "先進封裝",
+    "status": "量產／擴建", "start": "一期 2026-11 啟用",
+    "capacity": "未公布片數；滿載年營收估約 NT$800 億",
+    "notes": "首度進駐科學園區，一、二期總投資估達千億元；二期同步動土。2026 年 12 月再承租同園區約 1.7 萬坪土地 20 年。",
+    "sources": ["technews-ase-luzhu", "udn-ase-land"]
+  },
+  {
+    "id": "ase-renwu", "name": "日月光 仁武測試園區", "company": "日月光（台灣福雷電子）", "country": "台灣", "region": "台灣", "type": "日月光",
+    "lat": 22.6991, "lng": 120.3637, "precision": "大略", "address": "高雄市仁武產業園區",
+    "nodes": ["高階測試"], "category": "測試",
+    "status": "興建中", "start": "2027 起分期；2028–2029 完成",
+    "capacity": "未公布片數；兩基地年營收估約 NT$1,173 億",
+    "notes": "先進封裝後段的高階測試產能。J 坵塊投資 NT$2,489 億、K 坵塊 NT$1,174.5 億，2028 至 2029 年分期完成。",
+    "sources": ["udn-ase-renwu", "bnext-ase"]
+  },
+  {
+    "id": "ase-chungli", "name": "日月光 中壢廠", "company": "日月光", "country": "台灣", "region": "台灣", "type": "日月光",
+    "lat": 24.9718, "lng": 121.252, "precision": "廠區", "address": "桃園市中壢區中華路一段 550 號",
+    "nodes": ["封裝", "測試"], "category": "先進封裝",
+    "status": "量產", "start": "",
+    "capacity": "單廠未公布",
+    "notes": "與客戶討論在此加碼 CoWoS 相關產線，仍在評估階段。",
+    "sources": ["ase-sites", "moneydj-ase-cowos"]
+  },
+  {
+    "id": "ase-penang", "name": "日月光 檳城廠", "company": "日月光", "country": "馬來西亞", "region": "亞洲（台灣以外）", "type": "日月光",
+    "lat": 5.3084, "lng": 100.2942, "precision": "廠區", "address": "檳城峇六拜自由工業區第四期",
+    "nodes": ["封裝", "測試", "模組"], "category": "先進封裝",
+    "status": "量產", "start": "五廠 2025-02 啟用",
+    "capacity": "樓地板面積由 100 萬增至約 340 萬平方英尺",
+    "notes": "日月光在馬來西亞的封測基地，以車用、記憶體、電源與影像感測為主；標點為二廠。",
+    "sources": ["ase-penang"]
+  },
+  {
+    "id": "spil-tanzi", "name": "矽品 潭子大豐廠（總部）", "company": "矽品（日月光投控）", "country": "台灣", "region": "台灣", "type": "矽品",
+    "lat": 24.2235, "lng": 120.6919, "precision": "廠區", "address": "台中市潭子區大豐路三段 123 號",
+    "nodes": ["封裝", "測試"], "category": "先進封裝",
+    "status": "量產", "start": "",
+    "capacity": "單廠未公布",
+    "notes": "總部與主要封測基地；先進封裝在各廠的分工未公開。",
+    "sources": ["spil-sites"]
+  },
+  {
+    "id": "spil-ctsp", "name": "矽品 中科廠", "company": "矽品（日月光投控）", "country": "台灣", "region": "台灣", "type": "矽品",
+    "lat": 24.2221, "lng": 120.6259, "precision": "廠區", "address": "台中市大雅區科雅路 19 號",
+    "nodes": ["CoWoS-S", "CoW"], "category": "先進封裝",
+    "status": "量產", "start": "CoW：2025Q3 起放量",
+    "capacity": "單廠未公布",
+    "notes": "2024 年 8 月報導承接台積電首度釋出的 CoW 前段製程，當時全公司 CoWoS 相關產能約每年 4 萬至 5 萬片。",
+    "sources": ["technews-spil-cow"]
+  },
+  {
+    "id": "spil-erlin", "name": "矽品 二林廠", "company": "矽品（日月光投控）", "country": "台灣", "region": "台灣", "type": "矽品",
+    "lat": 23.9288, "lng": 120.4317, "precision": "廠區", "address": "彰化縣二林鎮中科二林大道二段 177 號",
+    "nodes": ["CoWoS（oS）"], "category": "先進封裝",
+    "status": "量產／擴建", "start": "最後一棟 2027 年完工",
+    "capacity": "單廠未公布",
+    "notes": "五棟廠房；2026 年 6 月再取得 11.15 公頃土地使用權，另傳申請近 50 公頃用地，累計投資可望上看 NT$2,000 億（尚待確認）。",
+    "sources": ["spil-sites", "udn-spil-erlin", "bnext-spil", "vlsi-spil"]
+  },
+  {
+    "id": "spil-huwei", "name": "矽品 虎尾廠", "company": "矽品（日月光投控）", "country": "台灣", "region": "台灣", "type": "矽品",
+    "lat": 23.7358, "lng": 120.4013, "precision": "大略", "address": "雲林縣虎尾鎮，中科虎尾園區",
+    "nodes": ["先進封裝"], "category": "先進封裝",
+    "status": "量產", "start": "2025-09",
+    "capacity": "單廠未公布",
+    "notes": "2022 年 11 月動土、2025 年 9 月啟用，已量產獲利。",
+    "sources": ["bnext-spil"]
+  },
+  {
+    "id": "spil-douliu", "name": "矽品 斗六廠", "company": "矽品（日月光投控）", "country": "台灣", "region": "台灣", "type": "矽品",
+    "lat": 23.718, "lng": 120.5075, "precision": "大略", "address": "雲林縣斗六市，雲林科技工業區",
+    "nodes": ["CoWoS"], "category": "先進封裝",
+    "status": "興建中", "start": "一期 2028 年",
+    "capacity": "未公布",
+    "notes": "2026 年 8 月動土，投資近千億元、開發約 6 公頃，導入 CoWoS。",
+    "sources": ["bnext-spil"]
+  },
+  {
+    "id": "spil-nanke", "name": "矽品 南科廠（原群創南科二廠）", "company": "矽品（日月光投控）", "country": "台灣", "region": "台灣", "type": "矽品",
+    "lat": 23.103, "lng": 120.2759, "precision": "廠區", "address": "台南市新市區環西路二段 2 號",
+    "nodes": ["先進封裝"], "category": "先進封裝",
+    "status": "規劃", "start": "",
+    "capacity": "未公布",
+    "notes": "2026 年 3 月以 NT$63.25 億購入，建物約 4.2 萬坪；用途與量產時程未說明。",
+    "sources": ["ctee-spil-innolux"]
+  },
+  {
+    "id": "spil-guishan", "name": "矽品 桃園龜山廠區", "company": "矽品（日月光投控）", "country": "台灣", "region": "台灣", "type": "矽品",
+    "lat": 25.048, "lng": 121.3687, "precision": "大略", "address": "桃園市龜山區，華亞科技園區",
+    "nodes": ["先進封裝"], "category": "先進封裝",
+    "status": "規劃", "start": "",
+    "capacity": "未公布",
+    "notes": "2026 年 11 月以 NT$197 億購入既有廠房（土地約 1.97 萬坪、建物約 4.93 萬坪）。",
+    "sources": ["cna-spil"]
+  },
+  {
+    "id": "umtc-guangfu", "name": "欣興 光復廠", "company": "欣興", "country": "台灣", "region": "台灣", "type": "載板廠",
+    "lat": 24.8715, "lng": 121.0223, "precision": "廠區", "address": "新竹縣湖口鄉光復北路，新竹產業園區",
+    "nodes": ["ABF 載板"], "category": "IC 載板",
+    "status": "量產／擴建", "start": "二廠 2027Q2 投產",
+    "capacity": "光復一廠＋楊梅一廠合計約 6,000 至 7,000 片/月，約占全公司 ABF 三成（財經專欄）",
+    "notes": "AI 伺服器用 ABF 主力。一廠三期 2026 年量產；二廠 2027 年第 2 季投產，與輝達簽有產能保留協議，2028 年中滿載。",
+    "sources": ["cnyes-abf3", "moneydj-abf", "mpbx-substrate", "unimicron-factory"]
+  },
+  {
+    "id": "umtc-yangmei", "name": "欣興 楊梅廠", "company": "欣興", "country": "台灣", "region": "台灣", "type": "載板廠",
+    "lat": 24.9153, "lng": 121.1739, "precision": "廠區", "address": "桃園市楊梅區梅獅路一段",
+    "nodes": ["ABF 載板"], "category": "IC 載板",
+    "status": "量產／擴建", "start": "二廠 2028 年量產",
+    "capacity": "光復一廠＋楊梅一廠合計約 6,000 至 7,000 片/月（財經專欄）",
+    "notes": "二廠 2028 年量產，三廠預計 2029 年貢獻。",
+    "sources": ["cnyes-abf3", "moneydj-abf", "unimicron-yangmei"]
+  },
+  {
+    "id": "umtc-hukou", "name": "欣興 湖口新基地", "company": "欣興", "country": "台灣", "region": "台灣", "type": "載板廠",
+    "lat": 24.869, "lng": 121.017, "precision": "大略", "address": "新竹縣湖口鄉，門牌未核實",
+    "nodes": ["ABF 載板"], "category": "IC 載板",
+    "status": "規劃", "start": "2030 年起貢獻",
+    "capacity": "未公布",
+    "notes": "以 NT$100.89 億取得約 1.9 萬坪；2029 年完成建物、下半年進設備。",
+    "sources": ["moneydj-abf"]
+  },
+  {
+    "id": "umtc-shanying", "name": "欣興 山鶯廠區（總部）", "company": "欣興", "country": "台灣", "region": "台灣", "type": "載板廠",
+    "lat": 24.9823, "lng": 121.3302, "precision": "廠區", "address": "桃園市龜山區山鶯路 177 號",
+    "nodes": ["IC 載板", "PCB"], "category": "IC 載板",
+    "status": "量產", "start": "",
+    "capacity": "單廠未公布",
+    "notes": "集團營運中心與主要生產基地之一。",
+    "sources": ["uptogo-unimicron"]
+  },
+  {
+    "id": "umtc-xinfeng", "name": "欣興 新豐廠", "company": "欣興", "country": "台灣", "region": "台灣", "type": "載板廠",
+    "lat": 24.8861, "lng": 121.0112, "precision": "廠區", "address": "新竹縣新豐鄉中崙 290 號",
+    "nodes": ["IC 載板"], "category": "IC 載板",
+    "status": "量產", "start": "",
+    "capacity": "單廠未公布",
+    "notes": "前身為全懋精密。",
+    "sources": ["uptogo-unimicron"]
+  },
+  {
+    "id": "umtc-suzhou", "name": "欣興 蘇州群策", "company": "欣興", "country": "中國", "region": "亞洲（台灣以外）", "type": "載板廠",
+    "lat": 31.32, "lng": 120.7745, "precision": "大略", "address": "蘇州工業園區",
+    "nodes": ["IC 載板", "PCB"], "category": "IC 載板",
+    "status": "量產", "start": "",
+    "capacity": "單廠未公布",
+    "notes": "",
+    "sources": ["uptogo-unimicron"]
+  },
+  {
+    "id": "nypcb-jinxing", "name": "南電 錦興廠", "company": "南電", "country": "台灣", "region": "台灣", "type": "載板廠",
+    "lat": 25.057, "lng": 121.2843, "precision": "廠區", "address": "桃園市蘆竹區南崁路一段 338 號",
+    "nodes": ["ABF 載板", "BT 載板"], "category": "IC 載板",
+    "status": "量產", "start": "",
+    "capacity": "單廠未公布",
+    "notes": "2026 年產能成長主要來自錦興、樹林、昆山三廠去瓶頸與製程升級。",
+    "sources": ["nypcb-sites", "ctee-nypcb"]
+  },
+  {
+    "id": "nypcb-shulin", "name": "南電 樹林廠", "company": "南電", "country": "台灣", "region": "台灣", "type": "載板廠",
+    "lat": 24.9736, "lng": 121.4046, "precision": "廠區", "address": "新北市樹林區味王街 57 號",
+    "nodes": ["ABF 載板"], "category": "IC 載板",
+    "status": "量產", "start": "",
+    "capacity": "單廠未公布",
+    "notes": "2026 年 8 月向母公司南亞承租樹林土地與廠房（租期 2026-10 至 2036-09）。",
+    "sources": ["nypcb-sites", "ctee-nypcb"]
+  },
+  {
+    "id": "nypcb-chiayi", "name": "南電 嘉義新廠", "company": "南電", "country": "台灣", "region": "台灣", "type": "載板廠",
+    "lat": 23.48, "lng": 120.449, "precision": "大略", "address": "嘉義，確切地點未公布（標點為嘉義市區示意）",
+    "nodes": ["ABF 載板"], "category": "IC 載板",
+    "status": "規劃", "start": "2029 年",
+    "capacity": "未公布",
+    "notes": "NT$468 億建大尺寸、高層數載板廠；MoneyDJ 稱 2029 年量產，也有報導稱 2028 年起陸續完工。",
+    "sources": ["moneydj-abf", "cnyes-abf3", "ctee-nypcb"]
+  },
+  {
+    "id": "nypcb-kunshan", "name": "南電 昆山廠", "company": "南電", "country": "中國", "region": "亞洲（台灣以外）", "type": "載板廠",
+    "lat": 31.3, "lng": 120.952, "precision": "大略", "address": "江蘇省昆山市長江南路 201 號（標點在該路段）",
+    "nodes": ["ABF 載板", "BT 載板"], "category": "IC 載板",
+    "status": "量產", "start": "",
+    "capacity": "單廠未公布",
+    "notes": "2027 至 2028 年以去瓶頸小幅增加產能。",
+    "sources": ["nypcb-sites", "cnyes-abf3"]
+  },
+  {
+    "id": "kinsus-youth", "name": "景碩 幼獅廠（六廠）", "company": "景碩", "country": "台灣", "region": "台灣", "type": "載板廠",
+    "lat": 24.9251, "lng": 121.1613, "precision": "廠區", "address": "桃園市楊梅區高獅路 580 號",
+    "nodes": ["ABF 載板"], "category": "IC 載板",
+    "status": "量產／擴建", "start": "2027 年倍增",
+    "capacity": "ABF 約 1,000 萬顆/月，2027 年增至 2,000 萬顆/月",
+    "notes": "公司 2027、2028 年新增 ABF 產能以此為主；基地最多可蓋四棟，已建兩棟。",
+    "sources": ["ctee-kinsus", "moneydj-abf"]
+  },
+  {
+    "id": "kinsus-qinghua", "name": "景碩 清華廠", "company": "景碩", "country": "台灣", "region": "台灣", "type": "載板廠",
+    "lat": 24.9847, "lng": 121.1069, "precision": "廠區", "address": "桃園市新屋區中華路 810 號",
+    "nodes": ["ABF 載板", "BT 載板"], "category": "IC 載板",
+    "status": "量產", "start": "",
+    "capacity": "單廠未公布",
+    "notes": "",
+    "sources": ["ctee-kinsus"]
+  },
+  {
+    "id": "kinsus-shilei", "name": "景碩 石磊廠", "company": "景碩", "country": "台灣", "region": "台灣", "type": "載板廠",
+    "lat": 24.9936, "lng": 121.1002, "precision": "廠區", "address": "桃園市新屋區中華路 1245 號",
+    "nodes": ["IC 載板"], "category": "IC 載板",
+    "status": "量產", "start": "",
+    "capacity": "單廠未公布",
+    "notes": "",
+    "sources": ["ctee-kinsus"]
+  },
+  {
+    "id": "kinsus-xinfeng", "name": "景碩 新豐廠", "company": "景碩", "country": "台灣", "region": "台灣", "type": "載板廠",
+    "lat": 24.8928, "lng": 120.9879, "precision": "廠區", "address": "新竹縣新豐鄉建興路二段 526 號",
+    "nodes": ["IC 載板"], "category": "IC 載板",
+    "status": "量產", "start": "",
+    "capacity": "單廠未公布",
+    "notes": "",
+    "sources": ["ctee-kinsus"]
+  },
+  {
+    "id": "zdt-kaohsiung", "name": "臻鼎 高雄 AI 園區", "company": "臻鼎", "country": "台灣", "region": "台灣", "type": "載板廠",
+    "lat": 22.8419, "lng": 120.2471, "precision": "廠區", "address": "高雄市路竹區路科九路 23 號",
+    "nodes": ["ABF 載板"], "category": "IC 載板",
+    "status": "試產", "start": "2026Q3 試產、Q4 量產（公司規劃）",
+    "capacity": "未公布",
+    "notes": "超高階 ABF，服務非中國客戶。",
+    "sources": ["fugle-zdt"]
+  },
+  {
+    "id": "zdt-shenzhen", "name": "臻鼎（禮鼎）深圳廠", "company": "臻鼎", "country": "中國", "region": "亞洲（台灣以外）", "type": "載板廠",
+    "lat": 22.7961, "lng": 113.8568, "precision": "大略", "address": "深圳市寶安區燕羅街道",
+    "nodes": ["ABF 載板"], "category": "IC 載板",
+    "status": "量產／擴建", "start": "深圳二廠 2026Q4 量產（公司規劃）",
+    "capacity": "未公布",
+    "notes": "ABF 主力；2026 年 9 月另有總投資人民幣 120 億元的新園區動工。",
+    "sources": ["fugle-zdt", "sohu-leading"]
+  },
+  {
+    "id": "zdt-qhd", "name": "臻鼎 秦皇島廠", "company": "臻鼎", "country": "中國", "region": "亞洲（台灣以外）", "type": "載板廠",
+    "lat": 39.9308, "lng": 119.4581, "precision": "廠區", "address": "河北省秦皇島市",
+    "nodes": ["BT 載板"], "category": "IC 載板",
+    "status": "量產", "start": "",
+    "capacity": "單廠未公布",
+    "notes": "2026 年上半年去瓶頸擴產，維持高稼動率。",
+    "sources": ["fugle-zdt"]
+  },
+  {
+    "id": "ibiden-gama", "name": "Ibiden 河間廠", "company": "Ibiden（揖斐電）", "country": "日本", "region": "亞洲（台灣以外）", "type": "載板廠",
+    "lat": 35.3838, "lng": 136.6011, "precision": "廠區", "address": "岐阜縣大垣市河間町 3-200",
+    "nodes": ["ABF 載板"], "category": "IC 載板",
+    "status": "興建中", "start": "2027 會計年度起陸續量產",
+    "capacity": "單廠未公布",
+    "notes": "投資約 2,200 億日圓；2026 年 10 月再核准約 1,510 億日圓於河間與海外廠，2029 會計年度量產。",
+    "sources": ["ibiden-sites", "mpbx-substrate"]
+  },
+  {
+    "id": "ibiden-ono", "name": "Ibiden 大野廠", "company": "Ibiden（揖斐電）", "country": "日本", "region": "亞洲（台灣以外）", "type": "載板廠",
+    "lat": 35.4312, "lng": 136.6235, "precision": "門牌", "address": "岐阜縣揖斐郡大野町下磯 237-1",
+    "nodes": ["ABF 載板"], "category": "IC 載板",
+    "status": "量產／擴建", "start": "2027 會計年度起陸續量產",
+    "capacity": "目標擴至現有的 3 倍",
+    "notes": "投資約 2,800 億日圓，輝達提供預付款保留產能。",
+    "sources": ["ibiden-sites", "mpbx-substrate"]
+  },
+  {
+    "id": "ibiden-central", "name": "Ibiden 大垣中央廠", "company": "Ibiden（揖斐電）", "country": "日本", "region": "亞洲（台灣以外）", "type": "載板廠",
+    "lat": 35.3738, "lng": 136.6066, "precision": "廠區", "address": "岐阜縣大垣市笠縫町 100-1",
+    "nodes": ["IC 載板"], "category": "IC 載板",
+    "status": "量產", "start": "",
+    "capacity": "單廠未公布",
+    "notes": "",
+    "sources": ["ibiden-sites"]
+  },
+  {
+    "id": "shinko-kohoku", "name": "新光電氣 更北廠（總部）", "company": "新光電氣（Shinko）", "country": "日本", "region": "亞洲（台灣以外）", "type": "載板廠",
+    "lat": 36.6019, "lng": 138.185, "precision": "廠區", "address": "長野縣長野市小島田町 80",
+    "nodes": ["覆晶載板"], "category": "IC 載板",
+    "status": "量產", "start": "",
+    "capacity": "單廠未公布",
+    "notes": "",
+    "sources": ["shinko-sites", "shinko-meti"]
+  },
+  {
+    "id": "shinko-chikuma", "name": "新光電氣 千曲廠", "company": "新光電氣（Shinko）", "country": "日本", "region": "亞洲（台灣以外）", "type": "載板廠",
+    "lat": 36.5534, "lng": 138.1504, "precision": "廠區", "address": "長野縣千曲市雨宮 2789-1",
+    "nodes": ["覆晶載板"], "category": "IC 載板",
+    "status": "量產", "start": "",
+    "capacity": "單廠未公布",
+    "notes": "最新的覆晶載板廠。",
+    "sources": ["shinko-sites", "shinko-meti"]
+  },
+  {
+    "id": "shinko-wakaho", "name": "新光電氣 若穗廠", "company": "新光電氣（Shinko）", "country": "日本", "region": "亞洲（台灣以外）", "type": "載板廠",
+    "lat": 36.6021, "lng": 138.2501, "precision": "廠區", "address": "長野縣長野市若穗川田 1457-1",
+    "nodes": ["覆晶載板"], "category": "IC 載板",
+    "status": "量產", "start": "",
+    "capacity": "單廠未公布",
+    "notes": "",
+    "sources": ["shinko-sites", "shinko-meti"]
+  },
+  {
+    "id": "ats-kulim", "name": "AT&S 居林廠", "company": "AT&S（奧特斯）", "country": "馬來西亞", "region": "亞洲（台灣以外）", "type": "載板廠",
+    "lat": 5.4479, "lng": 100.5626, "precision": "大略", "address": "居林高科技園區第四期，Lebuhraya Perdana 5 號",
+    "nodes": ["ABF 載板"], "category": "IC 載板",
+    "status": "量產／擴建", "start": "一廠 2027 會計年度爬坡",
+    "capacity": "未公布",
+    "notes": "擴產投資 15 億至 20 億歐元：一廠爬坡、二廠裝設備，另建載板核心新廠；客戶含 AMD。",
+    "sources": ["ats-sites", "ats-kulim", "vocus-abf5"]
+  },
+  {
+    "id": "ats-chongqing", "name": "AT&S 重慶廠", "company": "AT&S（奧特斯）", "country": "中國", "region": "亞洲（台灣以外）", "type": "載板廠",
+    "lat": 29.6353, "lng": 106.7522, "precision": "廠區", "address": "重慶市江北區魚嘴鎮長和路 58 號",
+    "nodes": ["ABF 載板"], "category": "IC 載板",
+    "status": "量產", "start": "",
+    "capacity": "單廠未公布",
+    "notes": "一廠與三廠生產覆晶 IC 載板。",
+    "sources": ["ats-sites"]
+  },
+  {
+    "id": "ats-leoben", "name": "AT&S 雷歐本廠（總部）", "company": "AT&S（奧特斯）", "country": "奧地利", "region": "歐洲", "type": "載板廠",
+    "lat": 47.3581, "lng": 15.0668, "precision": "廠區", "address": "Fabriksgasse 13, 8700 Leoben",
+    "nodes": ["IC 載板", "PCB"], "category": "IC 載板",
+    "status": "擴建", "start": "",
+    "capacity": "未公布",
+    "notes": "總部；IC 載板新廠仍列為建置中。",
+    "sources": ["ats-sites"]
+  },
+  {
+    "id": "semco-busan", "name": "三星電機 釜山廠", "company": "三星電機", "country": "韓國", "region": "亞洲（台灣以外）", "type": "載板廠",
+    "lat": 35.0953, "lng": 128.8557, "precision": "廠區", "address": "釜山市綠山產業中路 333",
+    "nodes": ["FC-BGA"], "category": "IC 載板",
+    "status": "量產", "start": "2026 年起供貨輝達",
+    "capacity": "單廠未公布",
+    "notes": "設有輝達專用 ABF 產線。",
+    "sources": ["mpbx-substrate"]
+  },
+  {
+    "id": "semco-sejong", "name": "三星電機 世宗廠", "company": "三星電機", "country": "韓國", "region": "亞洲（台灣以外）", "type": "載板廠",
+    "lat": 36.5407, "lng": 127.3327, "precision": "廠區", "address": "世宗市燕東面鳴鶴里",
+    "nodes": ["FC-BGA", "玻璃核心（試產）"], "category": "IC 載板",
+    "status": "量產／擴建", "start": "新產線 2028-09 量產",
+    "capacity": "未公布",
+    "notes": "投資 4.27 兆韓元擴充 FC-BGA。",
+    "sources": ["mpbx-substrate", "toms-abf"]
+  },
+  {
+    "id": "semco-vietnam", "name": "三星電機 越南廠", "company": "三星電機", "country": "越南", "region": "亞洲（台灣以外）", "type": "載板廠",
+    "lat": 21.43, "lng": 105.893, "precision": "廠區", "address": "太原省安平工業區",
+    "nodes": ["FC-BGA"], "category": "IC 載板",
+    "status": "量產／擴建", "start": "新廠最晚 2030-06 投產",
+    "capacity": "未公布",
+    "notes": "投資約 2.51 兆韓元；時程說法不一，韓媒引公告稱 2028 年 4 月。",
+    "sources": ["mpbx-substrate", "vocus-abf5"]
   },
   {
     "id": "tw-co-taichung", "name": "公司中科廠（已售予台積電）", "company": "公司 → 台積電", "country": "台灣", "region": "台灣", "type": "公司相關",
-    "lat": 24.225, "lng": 120.605,
+    "lat": 24.2114, "lng": 120.6162, "precision": "大略", "address": "中部科學園區台中園區",
     "nodes": ["5 代線", "7.5 代線"], "category": "公司相關",
     "status": "交易完成", "start": "2026-10",
     "capacity": "約 16.6 萬坪",
@@ -91,7 +469,7 @@
   },
   {
     "id": "tw-co-glass", "name": "公司玻璃基板試產線", "company": "公司", "country": "台灣", "region": "台灣", "type": "公司相關",
-    "lat": 24.782, "lng": 121.005,
+    "lat": 24.782, "lng": 121.005, "precision": "大略", "address": "地點未公開，以新竹示意",
     "nodes": ["TGV", "RDL", "玻璃核心基板"], "category": "公司相關",
     "status": "規劃／建置", "start": "",
     "capacity": "支援 510×515 mm 玻璃",
@@ -99,8 +477,53 @@
     "sources": ["ctee-1102"]
   },
   {
+    "id": "tw-f20", "name": "寶山 Fab 20", "company": "台積電", "country": "台灣", "region": "台灣", "type": "晶圓廠",
+    "lat": 24.7645, "lng": 121.0048, "precision": "廠區", "address": "新竹科學園區寶山園區",
+    "nodes": ["2 奈米", "A16"], "category": "先進製程",
+    "status": "量產", "start": "2025Q4",
+    "capacity": "2 奈米合計（含 F22）2026 年底約 9 萬至 14 萬片/月，各家估計不一",
+    "notes": "2 奈米主力；A16 預計 2026H2。",
+    "sources": ["ltn-2nm", "technews-2nm", "digitimes-2nm"]
+  },
+  {
+    "id": "tw-f22", "name": "高雄 Fab 22", "company": "台積電", "country": "台灣", "region": "台灣", "type": "晶圓廠",
+    "lat": 22.7105, "lng": 120.3155, "precision": "廠區", "address": "南部科學園區楠梓園區",
+    "nodes": ["2 奈米"], "category": "先進製程",
+    "status": "量產", "start": "2025Q4",
+    "capacity": "與寶山 F20 合計 2 奈米產能",
+    "notes": "與寶山同步擴產 2 奈米。",
+    "sources": ["digitimes-2nm"]
+  },
+  {
+    "id": "tw-f18", "name": "台南 Fab 18", "company": "台積電", "country": "台灣", "region": "台灣", "type": "晶圓廠",
+    "lat": 23.1161, "lng": 120.2613, "precision": "廠區", "address": "南部科學園區台南園區",
+    "nodes": ["5 奈米", "3 奈米"], "category": "先進製程",
+    "status": "量產", "start": "",
+    "capacity": "3 奈米約 16 萬至 21 萬片/月",
+    "notes": "部分 4 奈米產能轉為 3 奈米。",
+    "sources": ["technews-2nm"]
+  },
+  {
+    "id": "tw-f15", "name": "台中 Fab 15", "company": "台積電", "country": "台灣", "region": "台灣", "type": "晶圓廠",
+    "lat": 24.2123, "lng": 120.6156, "precision": "廠區", "address": "中部科學園區科雅六路 1 號",
+    "nodes": ["7 奈米", "16 奈米", "28 奈米"], "category": "成熟／特殊製程",
+    "status": "量產", "start": "",
+    "capacity": "",
+    "notes": "7 至 28 奈米。",
+    "sources": ["blackridge"]
+  },
+  {
+    "id": "tw-f25", "name": "台中 Fab 25", "company": "台積電", "country": "台灣", "region": "台灣", "type": "晶圓廠",
+    "lat": 24.2158, "lng": 120.6085, "precision": "廠區", "address": "中部科學園區台中園區",
+    "nodes": ["A14"], "category": "先進製程",
+    "status": "興建中", "start": "2028H2",
+    "capacity": "規劃 4 座廠",
+    "notes": "A14 製程，2028 下半年量產。",
+    "sources": ["blackridge"]
+  },
+  {
     "id": "us-az", "name": "亞利桑那 Fab 21", "company": "台積電", "country": "美國", "region": "美洲", "type": "晶圓廠",
-    "lat": 33.752, "lng": -112.130,
+    "lat": 33.7776, "lng": -112.1622, "precision": "廠區", "address": "5088 W. Innovation Circle, Phoenix",
     "nodes": ["4 奈米", "3 奈米", "2 奈米", "A16"], "category": "先進製程",
     "status": "量產／擴建", "start": "P1：2024Q4",
     "capacity": "P1：N4 量產；P2：N3，2027H2；P3：N2/A16 興建中",
@@ -108,17 +531,8 @@
     "sources": ["taipeitimes-kumamoto", "taipeitimes-az"]
   },
   {
-    "id": "us-ap1", "name": "亞利桑那 AP1 封裝廠", "company": "台積電", "country": "美國", "region": "美洲", "type": "先進封裝",
-    "lat": 33.73, "lng": -112.10,
-    "nodes": ["CoWoS"], "category": "先進封裝",
-    "status": "規劃", "start": "約 2028",
-    "capacity": "",
-    "notes": "台積電美國第一座先進封裝廠。Amkor 亞利桑那二期投資提高至 US$120 億，2028 年投產。",
-    "sources": ["vlsi-cowos", "trendforce-osat"]
-  },
-  {
     "id": "us-tx-brazos", "name": "德州布拉索斯郡新廠", "company": "台積電", "country": "美國", "region": "美洲", "type": "晶圓廠",
-    "lat": 30.63, "lng": -96.33,
+    "lat": 30.63, "lng": -96.33, "precision": "大略", "address": "德州布拉索斯郡，確切位置未公布",
     "nodes": ["2 奈米"], "category": "先進製程",
     "status": "規劃", "start": "目標 2031 年（媒體報導）",
     "capacity": "",
@@ -127,7 +541,7 @@
   },
   {
     "id": "jp-kumamoto", "name": "熊本 JASM", "company": "台積電（合資）", "country": "日本", "region": "亞洲（台灣以外）", "type": "晶圓廠",
-    "lat": 32.880, "lng": 130.820,
+    "lat": 32.8863, "lng": 130.8428, "precision": "廠區", "address": "熊本縣菊陽町",
     "nodes": ["12 奈米", "16 奈米", "28 奈米", "3 奈米"], "category": "成熟／特殊製程",
     "status": "量產／擴建", "start": "F1：2024 年底",
     "capacity": "F1：12 至 28 奈米；F2 興建中",
@@ -136,7 +550,7 @@
   },
   {
     "id": "de-dresden", "name": "德勒斯登 ESMC", "company": "台積電（持股 70%）", "country": "德國", "region": "歐洲", "type": "晶圓廠",
-    "lat": 51.125, "lng": 13.710,
+    "lat": 51.13, "lng": 13.7428, "precision": "廠區", "address": "德勒斯登北部",
     "nodes": ["16 奈米", "22 奈米", "28 奈米"], "category": "成熟／特殊製程",
     "status": "興建中", "start": "2027",
     "capacity": "",
@@ -145,7 +559,7 @@
   },
   {
     "id": "cn-nanjing", "name": "南京 Fab 16", "company": "台積電", "country": "中國", "region": "亞洲（台灣以外）", "type": "晶圓廠",
-    "lat": 32.110, "lng": 118.730,
+    "lat": 31.975, "lng": 118.5338, "precision": "廠區", "address": "南京市浦口區",
     "nodes": ["16 奈米", "28 奈米"], "category": "成熟／特殊製程",
     "status": "量產", "start": "",
     "capacity": "約 2 萬片/月",
@@ -154,7 +568,7 @@
   },
   {
     "id": "cn-shanghai", "name": "上海 Fab 10", "company": "台積電", "country": "中國", "region": "亞洲（台灣以外）", "type": "晶圓廠",
-    "lat": 31.030, "lng": 121.230,
+    "lat": 31.0409, "lng": 121.1556, "precision": "廠區", "address": "上海市松江區文翔路 4000 號",
     "nodes": ["8 吋成熟製程"], "category": "成熟／特殊製程",
     "status": "量產", "start": "",
     "capacity": "約 5 萬片/月（8 吋）",
