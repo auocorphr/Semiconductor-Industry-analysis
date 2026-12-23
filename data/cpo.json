@@ -39,10 +39,11 @@
     {
       "when": "2026",
       "title": "交換器 CPO 出貨",
-      "body": "COUPE 光引擎與 CoWoS 封裝的 ASIC 整合在同一基板上，頻寬 6.4 Tbps；輝達 Spectrum-X Photonics 交換器 2026 下半年進入量產出貨。",
+      "body": "COUPE 光引擎與 CoWoS 封裝的 ASIC 整合在同一基板上，頻寬 6.4 Tbps；輝達 Spectrum-X Photonics 交換器 2026 下半年進入量產出貨，黃仁勳 12 月 21 日年終信確認首款 CPO 已出貨；美銀估交換器出貨 2026 年約 1.4 萬台、2028 年約 19 萬台。",
       "sources": [
         "technews-cpo-2026",
-        "udn-cpo-nvidia"
+        "udn-cpo-nvidia",
+        "ctee-nvidia-cpo-shipped"
       ]
     },
     {

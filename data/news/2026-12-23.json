@@ -1,0 +1,117 @@
+{
+  "issue": 27,
+  "date": "2026-12-23",
+  "headline": "川普對《出口管制現代化法案》只說「我們拭目以待」，沒有承諾簽署，費半應聲跌 4.57%、台積電 ADR 跌 3.06%。CPO 方面，黃仁勳在年終信確認輝達首款 CPO 產品已出貨，美銀估 CPO 交換器出貨量由 2026 年約 1.4 萬台增到 2028 年約 19 萬台。",
+  "items": [
+    {
+      "date": "2026-12-23",
+      "category": "台積電",
+      "title": "麥格理下修 AI 股目標價，下一關看台積電財測",
+      "url": "https://www.ctee.com.tw/news/20261223700082-439901",
+      "summary": "AI 指標股目標價多數下修約 2–6 成，但沒有調降任何評等；欣興、景碩因 ABF 載板缺口可望收斂而調降目標本益比。"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "台積電",
+      "title": "川普未承諾簽署晶片管制法案",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5680980",
+      "summary": "被問到是否簽署只答「我們拭目以待」；國會已休會，法案能否生效仍有變數。"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "台積電",
+      "title": "經濟部四點回應：台廠只代工",
+      "url": "https://news.tvbs.com.tw/money/4068927",
+      "summary": "台廠依客戶設計代工，不直接處理後續銷售；晶片位置追蹤原則上由美國 IC 設計公司主導；施行細節仍不明。"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "台積電",
+      "title": "台積電收 2,145 元，台股跌 853 點",
+      "url": "https://news.cts.com.tw/cna/money/202612/202612223114583.html",
+      "summary": "台積電跌 50 元，加權指數收 38,667.49 點（跌 2.16%），成交 7,071.86 億元；當晚 ADR 再跌 3.06%。"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "CPO",
+      "title": "美銀估 CPO 交換器 2028 年約 19 萬台",
+      "url": "https://www.ctee.com.tw/news/20261223700068-439901",
+      "summary": "2026 年約 1.4 萬台、2027 年約 5.2 萬台、2028 年約 19 萬台，2030 年有機會到 140 萬台；市場關注 2027 年第二季是否放量。"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "CPO",
+      "title": "Lightmatter：雷射與光纖會是下一個瓶頸",
+      "url": "https://technews.tw/2026/12/22/lightmatter-2027-ai-trend",
+      "summary": "雷射出貨 2026 年約增 50%，四年內增到 7 倍以上、約 20 億顆；512 顆 GPU 的叢集用單向光傳輸需逾 13 萬條光纖（業者自家預測）。"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "CPO",
+      "title": "美國光通訊股大跌",
+      "url": "https://startupfortune.com/optical-stocks-slide-as-congress-sends-chip-export-curbs-to-trump",
+      "summary": "Coherent 盤中最多跌 13%，Lumentum、Credo、Astera Labs 跌約 7–9%；報導指法案並未涵蓋雷射與光收發模組。"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "CPO",
+      "title": "ficonTEC 與漢民測試擴大 CPO 測試合作",
+      "url": "https://tspasemiconductor.substack.com/p/semicon-japan-2026-silicon-photonics",
+      "summary": "INS-2 可對 300 mm 矽光子晶圓做雙面光電測試，含六軸光學對位；雙方 10 月宣布合作、11 月擴大，加快台灣導入。"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "CPO",
+      "title": "黃仁勳年終信：首款 CPO 已出貨",
+      "url": "https://www.ctee.com.tw/news/20261222700990-430502",
+      "summary": "首款 CPO 交換器 Quantum-X Q3450-LD 獲美國雲端業者 Lambda 採用；台廠涵蓋台積電、矽品、波若威、上詮、光聖、聯亞等。"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "供應鏈",
+      "title": "ASML 回應：DUV 擴產計畫不變",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "summary": "國會表決本身不會立刻改變營運；2027 年浸潤式 DUV 產能仍增 30%，並評估 2028 年再增；擔心無法履行在中國的維修義務。"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "供應鏈",
+      "title": "設備管制給盟國 150 天協商",
+      "url": "https://hk.investing.com/news/stock-market-news/article-1816274",
+      "summary": "美國須在 150 天內與日本、荷蘭等談妥設備出口管制，否則把管制延伸到外國製設備。"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "供應鏈",
+      "title": "TrendForce：網通晶片走向小晶片，力成 FOPLP 受惠",
+      "url": "https://www.ctee.com.tw/news/20261223700072-439901",
+      "summary": "交換晶片容量由 51.2T 進到 102.4T，並往 204.8T 演進；力成的扇出型面板級封裝與博通合作，未來可能切入 CPO。"
+    }
+  ],
+  "unverified": [
+    "川普是否簽署法案、中國會採取哪些反制措施，目前都不明朗。",
+    "CPO 交換器出貨量是美銀估計，不是輝達公布；雷射與光纖需求是 Lightmatter 自家預測。",
+    "惠特 12 月 22 日法說會，截稿前沒有找到會後報導。"
+  ],
+  "implications": [
+    {
+      "title": "CPO 已出貨，光纖對位用玻璃件要在 2027 年送樣",
+      "body": "若美銀估計成立，2027 到 2028 年交換器出貨量會增為約 3.7 倍，光纖陣列廠需要更多精密玻璃件；公司宜先當它們的上游供應商（推論）。"
+    },
+    {
+      "title": "雷射缺料替 Micro LED 光互連多了一個理由",
+      "body": "Micro LED 不用磷化銦雷射，適合機櫃內短距離傳輸；供料穩定可當賣點，但速率與能效仍要用實測數據證明（推論）。"
+    },
+    {
+      "title": "面板級封裝不只台積電一條路",
+      "body": "力成與博通已在合作 FOPLP，公司的大尺寸玻璃載板與 RDL 有台積電以外的潛在應用（推論）。"
+    }
+  ],
+  "next": [
+    "川普是否簽署《出口管制現代化法案》，以及中國反制是否涉及稀土與鎵",
+    "惠特 12 月 22 日法說會內容：矽光子設備出貨時程與雷射代工產能",
+    "台積電 12 月營收（預計 1 月 8 日）與 1 月 14 日法說會的財測與資本支出",
+    "輝達 CPO 交換器 2027 年第二季是否放量；先進光 V-groove 客戶驗證、上詮 6.4T FAU、格芯光子技術中心地點",
+    "面板級封裝尺寸何時定案；聯電／Silicon Box 量產時程；台積電玻璃基板試產線夥伴"
+  ]
+}
