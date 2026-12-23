@@ -37,10 +37,24 @@ for d in idx.get("pinned", []):
         errors.append(f"news/index.json 的 pinned 列了 {d}，但 issues 裡沒有這一期")
 
 src = load(root / "sources.json") or {}
+types = {"台積電封裝", "日月光", "矽品", "載板廠", "公司相關", "晶圓廠"}
+precisions = {"廠區", "門牌", "大略"}
 for s in load(root / "sites.json") or []:
+    if s.get("type") not in types:
+        errors.append(f"sites.json「{s.get('name')}」type 必須是 {sorted(types)}")
+    if s.get("precision") not in precisions:
+        errors.append(f"sites.json「{s.get('name')}」precision 必須是 {sorted(precisions)}")
     for sid in s.get("sources", []):
         if sid not in src:
             errors.append(f"sites.json「{s.get('name')}」引用不存在的來源 {sid}")
+
+cap = load(root / "capacity.json") or {}
+for r in cap.get("packaging", []) + cap.get("substrate", []):
+    if r.get("type") not in types:
+        errors.append(f"capacity.json「{r.get('company')}」type 必須是 {sorted(types)}")
+    for sid in r.get("sources", []):
+        if sid not in src:
+            errors.append(f"capacity.json「{r.get('company')}」引用不存在的來源 {sid}")
 
 if errors:
     print("\n".join(errors)); sys.exit(1)

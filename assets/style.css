@@ -12,6 +12,8 @@
   --s2: #f47230;   /* 公司 */
   --s3: #00b894;   /* 先進封裝 */
   --s1-soft: #cce3fd;
+  /* 地圖類型：台積電封裝、日月光、矽品、載板廠、公司相關、晶圓廠（已檢查色弱可辨識） */
+  --m1: #008f6b; --m2: #257de0; --m3: #6d3bbd; --m4: #e0559f; --m5: #d95f14; --m6: #6b6b66;
   --muted: #a9a9a4;
   --tint: rgba(37, 125, 224, .07);
   --hi: #c2410c;
@@ -24,6 +26,7 @@
     --bg: #121212; --surface: #1b1b1b; --surface-2: #242424; --border: #2f2f2f;
     --text: #efefef; --text-2: #a3a3a3; --grid: #2c2c2c; --axis: #555;
     --s1: #338ced; --s2: #e76624; --s3: #00a888; --s1-soft: #1757ac; --muted: #5d5d5d;
+    --m1: #009373; --m2: #58a0f0; --m3: #7f4bd1; --m4: #e264a6; --m5: #cc5a15; --m6: #8a8a85;
     --tint: rgba(51, 140, 237, .10); --hi: #fb923c;
     --shadow: none;
   }
@@ -33,6 +36,7 @@
   --bg: #121212; --surface: #1b1b1b; --surface-2: #242424; --border: #2f2f2f;
   --text: #efefef; --text-2: #a3a3a3; --grid: #2c2c2c; --axis: #555;
   --s1: #338ced; --s2: #e76624; --s3: #00a888; --s1-soft: #1757ac; --muted: #5d5d5d;
+    --m1: #009373; --m2: #58a0f0; --m3: #7f4bd1; --m4: #e264a6; --m5: #cc5a15; --m6: #8a8a85;
   --tint: rgba(51, 140, 237, .10); --hi: #fb923c;
   --shadow: none;
 }
@@ -125,6 +129,11 @@ input[type="search"] { flex: 1 1 200px; max-width: 320px; }
 .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; box-shadow: 0 0 0 2px var(--surface); }
 .badge { font-size: 11.5px; padding: 1px 8px; border-radius: 999px; background: var(--surface-2); color: var(--text-2); border: 1px solid var(--border); white-space: nowrap; }
 .badge.hi { color: var(--hi); border-color: color-mix(in srgb, var(--hi) 40%, var(--border)); }
+.pin-wrap { background: none; border: 0; }
+.pin { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; background: var(--c); color: #fff; font-size: 11.5px; font-weight: 700; line-height: 1; border: 2px solid var(--surface); box-shadow: 0 1px 3px rgba(0,0,0,.35); }
+.pin.approx { background: var(--surface); color: var(--text); border: 2px dashed var(--c); }
+.site-item .t { flex-wrap: wrap; }
+#capacity-tables table { min-width: 720px; }
 .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: var(--surface) !important; color: var(--text) !important; }
 .leaflet-popup-content { font-family: inherit; font-size: 13.5px; line-height: 1.55; margin: 12px 14px !important; }
 .leaflet-popup-content h4 { margin: 0 0 4px; font-size: 15px; }

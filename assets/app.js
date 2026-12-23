@@ -2,8 +2,11 @@
 (() => {
   'use strict';
 
-  const TYPE_COLOR = { '晶圓廠': 'var(--s1)', '先進封裝': 'var(--s3)', '公司相關': 'var(--s2)' };
-  const TYPE_ORDER = ['晶圓廠', '先進封裝', '公司相關'];
+  // 地圖類型：顏色之外，標點上再放一個字，色弱或黑白列印也分得出來
+  const TYPE_COLOR = { '台積電封裝': 'var(--m1)', '日月光': 'var(--m2)', '矽品': 'var(--m3)', '載板廠': 'var(--m4)', '公司相關': 'var(--m5)', '晶圓廠': 'var(--m6)' };
+  const TYPE_MARK = { '台積電封裝': '台', '日月光': '日', '矽品': '矽', '載板廠': '板', '公司相關': '公', '晶圓廠': '晶' };
+  const TYPE_ORDER = Object.keys(TYPE_COLOR);
+  const TYPE_LABEL = (t) => (t === '晶圓廠' ? '台積電晶圓廠（參考）' : t);
   const REL_ORDER = { '直接競爭': 0, '高': 1, '中': 2, '低': 3 };
   const NEWS_CATS = ['台積電', 'CPO', '供應鏈', '公司'];
 
@@ -83,13 +86,13 @@
 
   /* ---------- Map ---------- */
   function initMap(sites, sources) {
-    const state = { types: new Set(TYPE_ORDER), region: '', status: '', q: '', sel: null };
+    const state = { types: new Set(TYPE_ORDER.filter((t) => t !== '晶圓廠')), view: '台灣', region: '', status: '', q: '', sel: null };
     const regions = [...new Set(sites.map((s) => s.region))];
     const statuses = [...new Set(sites.map((s) => s.status))];
     $('#region-select').insertAdjacentHTML('beforeend', regions.map((r) => `<option>${esc(r)}</option>`).join(''));
     $('#status-select').insertAdjacentHTML('beforeend', statuses.map((r) => `<option>${esc(r)}</option>`).join(''));
     $('#type-chips').innerHTML = TYPE_ORDER.map((t) =>
-      `<button class="chip" aria-pressed="true" data-type="${esc(t)}"><i class="sw" style="background:${TYPE_COLOR[t]}"></i>${esc(t)}</button>`).join(' ');
+      `<button class="chip" aria-pressed="${state.types.has(t)}" data-type="${esc(t)}"><i class="sw" style="background:${TYPE_COLOR[t]}"></i>${esc(TYPE_LABEL(t))}</button>`).join(' ');
 
     let map = null, tiles = null;
     const markers = {};
@@ -107,6 +110,7 @@
         <div class="muted small">${esc(s.company)} · ${esc(s.country)} · ${esc(s.type)}</div>
         <div><b>製程／技術：</b>${esc(s.nodes.join('、'))}</div>
         <div><b>狀態：</b>${esc(s.status)}${s.start ? '（' + esc(s.start) + '）' : ''}</div>
+        ${s.address ? `<div><b>位置：</b>${esc(s.address)}${s.precision === '大略' ? ' <span class="badge">大略位置</span>' : ''}</div>` : ''}
         ${s.capacity ? `<div><b>產能：</b>${esc(s.capacity)}</div>` : ''}
         ${s.notes ? `<div style="margin-top:4px">${esc(s.notes)}</div>` : ''}
         ${src ? `<div class="small muted" style="margin-top:6px">來源：${src}</div>` : ''}`;
@@ -115,24 +119,24 @@
     function build() {
       if (map) { map.invalidateSize(); return; }
       if (typeof L === 'undefined') { $('#map').innerHTML = '<div class="empty">地圖元件載入失敗，請檢查網路連線。</div>'; return; }
-      map = L.map('map', { worldCopyJump: true, scrollWheelZoom: false }).setView([28, 60], 2);
+      map = L.map('map', { worldCopyJump: true, scrollWheelZoom: false }).setView([23.8, 120.9], 7);
       tiles = L.tileLayer(tileUrl(), {
         maxZoom: 18, className: 'base-tiles',
         attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
       }).addTo(map);
       map.on('click', () => map.scrollWheelZoom.enable());
       sites.forEach((s) => {
-        const m = L.circleMarker([s.lat, s.lng], {
-          radius: 8, weight: 2, color: css('--surface') || '#fff', fillOpacity: .95,
-          fillColor: css(TYPE_COLOR[s.type].slice(4, -1)),
+        const m = L.marker([s.lat, s.lng], {
+          title: s.name, alt: s.name,
+          icon: L.divIcon({
+            className: 'pin-wrap', iconSize: [22, 22], iconAnchor: [11, 11], popupAnchor: [0, -10],
+            html: `<span class="pin${s.precision === '大略' ? ' approx' : ''}" style="--c:${TYPE_COLOR[s.type]}">${TYPE_MARK[s.type]}</span>`,
+          }),
         }).bindPopup(popupHtml(s), { maxWidth: 300 });
         m.on('click', () => select(s.id, false));
         markers[s.id] = m;
       });
-      window.addEventListener('themechange', () => {
-        tiles.setUrl(tileUrl());
-        sites.forEach((s) => markers[s.id].setStyle({ color: css('--surface'), fillColor: css(TYPE_COLOR[s.type].slice(4, -1)) }));
-      });
+      window.addEventListener('themechange', () => tiles.setUrl(tileUrl()));
       apply(true);
     }
 
@@ -141,7 +145,7 @@
       return sites.filter((s) => state.types.has(s.type)
         && (!state.region || s.region === state.region)
         && (!state.status || s.status === state.status)
-        && (!q || [s.name, s.company, s.country, s.notes, s.capacity, ...s.nodes].join(' ').toLowerCase().includes(q)));
+        && (!q || [s.name, s.company, s.country, s.notes, s.capacity, s.address, ...s.nodes].join(' ').toLowerCase().includes(q)));
     }
 
     function apply(fit) {
@@ -150,13 +154,15 @@
       if (map) sites.forEach((s) => { const m = markers[s.id]; ids.has(s.id) ? m.addTo(map) : m.remove(); });
       $('#site-list').innerHTML = vis.length ? vis.map((s) => `
         <div class="site-item${state.sel === s.id ? ' sel' : ''}" data-id="${esc(s.id)}" tabindex="0">
-          <div class="t"><i class="dot" style="background:${TYPE_COLOR[s.type]}"></i>${esc(s.name)} <span class="badge">${esc(s.status)}</span></div>
+          <div class="t"><i class="dot" style="background:${TYPE_COLOR[s.type]}"></i>${esc(s.name)} <span class="badge">${esc(s.status)}</span>${s.precision === '大略' ? '<span class="badge">大略位置</span>' : ''}</div>
           <div class="m">${esc(s.country)} · ${esc(s.nodes.join('、'))}</div>
         </div>`).join('') : '<div class="empty">沒有符合條件的基地</div>';
       if (fit && map && vis.length) {
-        if (state.region === '台灣') map.fitBounds(L.latLngBounds(vis.map((s) => [s.lat, s.lng])).pad(0.3));
-        else if (!state.region && !state.q && state.types.size === 3) map.setView([28, 60], 2);
-        else map.fitBounds(L.latLngBounds(vis.map((s) => [s.lat, s.lng])).pad(0.4), { maxZoom: 8 });
+        // 沒選地區時，依「看台灣／看全球」決定範圍
+        const inTw = vis.filter((s) => s.region === '台灣');
+        const shown = !state.region && state.view === '台灣' && inTw.length ? inTw : vis;
+        if (!state.region && !state.q && state.view === '全球' && map.getSize().x > 700) map.setView([30, 13], 2);
+        else map.fitBounds(L.latLngBounds(shown.map((s) => [s.lat, s.lng])).pad(0.08), { maxZoom: 13 });
       }
       renderRegionChart(vis);
     }
@@ -165,7 +171,7 @@
       state.sel = id;
       $$('.site-item').forEach((el) => el.classList.toggle('sel', el.dataset.id === id));
       const s = sites.find((x) => x.id === id);
-      if (map && s && fly) { map.flyTo([s.lat, s.lng], Math.max(map.getZoom(), 7), { duration: .6 }); markers[id].openPopup(); }
+      if (map && s && fly) { map.flyTo([s.lat, s.lng], Math.max(map.getZoom(), s.precision === '大略' ? 12 : 15), { duration: .6 }); map.once('moveend', () => { if (state.sel === id) markers[id].openPopup(); }); }
     }
 
     $('#type-chips').addEventListener('click', (e) => {
@@ -173,6 +179,12 @@
       const t = b.dataset.type;
       state.types.has(t) ? state.types.delete(t) : state.types.add(t);
       b.setAttribute('aria-pressed', state.types.has(t));
+      apply(true);
+    });
+    $('#view-toggle').addEventListener('click', (e) => {
+      const b = e.target.closest('.chip'); if (!b) return;
+      state.view = b.dataset.view; state.region = ''; $('#region-select').value = '';
+      $$('#view-toggle .chip').forEach((x) => x.setAttribute('aria-pressed', x === b));
       apply(true);
     });
     $('#region-select').addEventListener('change', (e) => { state.region = e.target.value; apply(true); });
@@ -183,6 +195,17 @@
 
     onShow.map = () => requestAnimationFrame(build);
     apply(false);
+  }
+
+  /* 各公司產能一覽 */
+  function renderCapacity(cap, sources) {
+    const rows = (list) => list.map((r) => `<tr>
+      <td style="white-space:nowrap"><i class="dot" style="background:${TYPE_COLOR[r.type]};display:inline-block;margin-right:6px"></i><b>${esc(r.company)}</b></td>
+      <td>${esc(r.scope)}</td><td>${esc(r.now)}</td><td>${esc(r.next)}</td>
+      <td class="small">${r.sources.map((id) => srcLink(sources[id], true)).filter(Boolean).join('、')}</td></tr>`).join('');
+    const table = (title, list) => `<h3 style="margin:14px 0 8px">${title}</h3><div class="table-wrap"><table>
+      <thead><tr><th>公司</th><th>計算範圍</th><th>目前</th><th>擴產目標</th><th>來源</th></tr></thead><tbody>${rows(list)}</tbody></table></div>`;
+    $('#capacity-tables').innerHTML = table('先進封裝', cap.packaging) + table('IC 載板', cap.substrate) + `<p class="small muted">${esc(cap.note)}</p>`;
   }
 
   /* 各地區基地數：水平堆疊長條，依類型上色 */
@@ -199,13 +222,13 @@
       svg += `<text x="${L0 - 10}" y="${y + 14}" text-anchor="end">${esc(row.r)}</text>`;
       row.by.forEach(({ t, n }) => {
         if (!n) return; const w = n * sc;
-        svg += `<rect x="${x}" y="${y}" width="${Math.max(w - 2, 1)}" height="20" rx="4" fill="${TYPE_COLOR[t]}" data-tip="${esc(row.r)} · ${esc(t)}：${n} 處"></rect>`;
+        svg += `<rect x="${x}" y="${y}" width="${Math.max(w - 2, 1)}" height="20" rx="4" fill="${TYPE_COLOR[t]}" data-tip="${esc(row.r)} · ${esc(TYPE_LABEL(t))}：${n} 處"></rect>`;
         x += w;
       });
       svg += `<text class="val" x="${x + 6}" y="${y + 14}">${tot}</text>`;
     });
     svg += '</svg>';
-    $('#region-chart').innerHTML = svg + `<div class="legend">${TYPE_ORDER.map((t) => `<span><i class="dot" style="background:${TYPE_COLOR[t]}"></i>${t}</span>`).join('')}</div>`;
+    $('#region-chart').innerHTML = svg + `<div class="legend">${TYPE_ORDER.filter((t) => vis.some((s) => s.type === t)).map((t) => `<span><i class="dot" style="background:${TYPE_COLOR[t]}"></i>${esc(TYPE_LABEL(t))}</span>`).join('')}</div>`;
     bindTips($('#region-chart'));
   }
 
@@ -682,13 +705,14 @@
   async function boot() {
     initTheme();
     try {
-      const [meta, sites, packaging, supply, company, sources, newsIdx, valueChain, talent, skills, cpo] = await Promise.all([
+      const [meta, sites, packaging, supply, company, sources, newsIdx, valueChain, talent, skills, cpo, capacity] = await Promise.all([
         getJSON('data/meta.json'), getJSON('data/sites.json'), getJSON('data/packaging.json'),
-        getJSON('data/supply-chain.json'), getJSON('data/company.json'), getJSON('data/sources.json'), getJSON('data/news/index.json'), getJSON('data/value-chain.json'), getJSON('data/talent.json'), getJSON('data/skills.json'), getJSON('data/cpo.json'),
+        getJSON('data/supply-chain.json'), getJSON('data/company.json'), getJSON('data/sources.json'), getJSON('data/news/index.json'), getJSON('data/value-chain.json'), getJSON('data/talent.json'), getJSON('data/skills.json'), getJSON('data/cpo.json'), getJSON('data/capacity.json'),
       ]);
       const issues = await Promise.all(newsIdx.issues.map((d) => getJSON(`data/news/${d}.json`)));
       renderOverview(meta);
       initMap(sites, sources);
+      renderCapacity(capacity, sources);
       renderPackaging(packaging);
       renderSupply(supply);
       renderCompany(company, sources);

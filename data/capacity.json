@@ -1,0 +1,18 @@
+{
+  "note": "CoWoS 以片/月計，ABF 以顆/月或倍數計，單位不同不能相加或互比。除公司公告外都是法人或媒體估計；各家口徑不同時列出區間。",
+  "packaging": [
+    {"company": "台積電", "type": "台積電封裝", "scope": "CoWoS（12 吋片/月）", "now": "約 12 萬至 14 萬片（2026 年底）", "next": "約 18 萬至 22 萬片（2027 年底）", "sources": ["uanalyze-cowos", "wantrich-osat"]},
+    {"company": "日月光＋矽品", "type": "日月光", "scope": "類 CoWoS（12 吋片/月）", "now": "約 2 萬片（2026 年底）；另有估計約 3 萬片", "next": "約 4.5 萬片（2027 年底）", "sources": ["technews-ap-2026", "uanalyze-cowos", "vlsi-spil"]},
+    {"company": "矽品", "type": "矽品", "scope": "先進封裝（公司公告）", "now": "未單獨公布", "next": "2029 年中前增至 3 倍（與輝達協議）", "sources": ["cna-spil-nvda"]},
+    {"company": "封測廠合計（含 Amkor）", "type": "日月光", "scope": "CoWoS（12 吋片/月）", "now": "約 4 萬片（2026 年底）", "next": "約 6.5 萬片（2027 年底）", "sources": ["wantrich-osat"]}
+  ],
+  "substrate": [
+    {"company": "欣興", "type": "載板廠", "scope": "ABF 載板", "now": "未公布總量", "next": "2027 年比目前多約 30% 至 40%", "sources": ["vocus-abf4"]},
+    {"company": "景碩", "type": "載板廠", "scope": "ABF 載板（顆/月）", "now": "約 4,000 萬顆（2026 年底）", "next": "2027 年 5,000 萬、2028 年 6,500 萬、2029 年 8,000 萬顆", "sources": ["ctee-kinsus"]},
+    {"company": "南電", "type": "載板廠", "scope": "ABF 載板", "now": "未公布", "next": "NT$468 億新廠，約 2029 年量產", "sources": ["moneydj-abf", "ctee-nypcb"]},
+    {"company": "臻鼎", "type": "載板廠", "scope": "ABF／BT 載板", "now": "未公布", "next": "深圳二廠、高雄廠規劃 2026 年第 4 季量產", "sources": ["fugle-zdt"]},
+    {"company": "Ibiden", "type": "載板廠", "scope": "AI 伺服器用載板", "now": "未公布", "next": "2028 年達 2024 年的 2.8 倍", "sources": ["toms-abf"]},
+    {"company": "三星電機", "type": "載板廠", "scope": "FC-BGA", "now": "未公布", "next": "世宗新線 2028 年 9 月量產（4.27 兆韓元）", "sources": ["mpbx-substrate"]},
+    {"company": "AT&S", "type": "載板廠", "scope": "ABF 載板", "now": "未公布", "next": "居林擴產 15 億至 20 億歐元", "sources": ["ats-kulim"]}
+  ]
+}

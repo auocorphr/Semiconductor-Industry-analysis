@@ -103,6 +103,295 @@
     "date": "2026-10-27",
     "tier": "分析與評論（可信度較低）"
   },
+  "tsmc-fabs": {
+    "title": "台積電：晶圓廠區與先進封測廠地址",
+    "url": "https://www.tsmc.com/chinese/aboutTSMC/tsmc_fabs",
+    "date": "2026-12-23",
+    "tier": "公司與新聞"
+  },
+  "visera-iso": {
+    "title": "采鈺：桃園廠溫室氣體查證聲明（廠址）",
+    "url": "https://esg.tsmc.com/en-US/file/public/ISO14064_VisEra_Taoyuan_2024(1).pdf",
+    "date": "2024",
+    "tier": "公司與新聞"
+  },
+  "udn-tsmc-ap": {
+    "title": "經濟日報：台積電先進封裝台美兩地擴產",
+    "url": "https://money.udn.com/money/story/5612/9940078",
+    "date": "2026-12-15",
+    "tier": "公司與新聞"
+  },
+  "biggo-ap7": {
+    "title": "BigGo Finance：台積電嘉義再增五座先進封裝廠",
+    "url": "https://finance.biggo.com/news/eed2fb7b-e7ef-4ab6-9e71-a54fb4d01865",
+    "date": "2026-09-28",
+    "tier": "公司與新聞"
+  },
+  "cnyes-ap-map": {
+    "title": "鉅亨號專欄：台積電先進封裝各廠產能推算",
+    "url": "https://hao.cnyes.com/post/273554",
+    "date": "2026-10-22",
+    "tier": "分析與評論（可信度較低）"
+  },
+  "vocus-tsmc-build": {
+    "title": "方格子：台積電全國建廠大盤點",
+    "url": "https://vocus.cc/article/69958cfffd8978000145f44d",
+    "date": "2026-10-09",
+    "tier": "分析與評論（可信度較低）"
+  },
+  "cnyes-innolux4": {
+    "title": "鉅亨網：群創南科四廠售予台積電",
+    "url": "https://news.cnyes.com/news/id/5685545",
+    "date": "2024-08-15",
+    "tier": "公司與新聞"
+  },
+  "abmedia-copos": {
+    "title": "鏈新聞：台積電首條 CoPoS 試產線進駐采鈺龍潭廠",
+    "url": "https://abmedia.io/tsmc-firstcopos-demo-equipment-enters-visera",
+    "date": "2026",
+    "tier": "公司與新聞"
+  },
+  "technews-copos": {
+    "title": "科技新報：台積電 CoPoS 進入核心測試階段",
+    "url": "https://technews.tw/2026/06/10/tsmcs-copos-advanced-packaging-enters-core-testing-phase/",
+    "date": "2026-06-10",
+    "tier": "公司與新聞"
+  },
+  "yahoo-az-ap": {
+    "title": "Yahoo 新聞：台積電亞利桑那先進封測廠動工，預定 2029 年投產",
+    "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BA%9E%E5%88%A9%E6%A1%91%E9%82%A3%E5%85%88%E9%80%B2%E5%B0%81%E6%B8%AC%E5%BB%A0%E5%8B%95%E5%B7%A5-%E9%A0%90%E5%AE%9A2029%E5%B9%B4%E6%8A%95%E7%94%A2-052028636.html",
+    "date": "2026-04",
+    "tier": "公司與新聞"
+  },
+  "ctee-az-ap": {
+    "title": "工商時報：台積電在美先進封裝拚 2028 上半年運轉",
+    "url": "https://chinatimes.com/newspapers/20261012000128-260202?chdtv=",
+    "date": "2026-10-12",
+    "tier": "公司與新聞"
+  },
+  "ase-sites": {
+    "title": "日月光：全球工廠",
+    "url": "https://ase.aseglobal.com/ch/about-ase/manufacturing-facilities/",
+    "date": "2026-12-23",
+    "tier": "公司與新聞"
+  },
+  "ase-penang": {
+    "title": "日月光：馬來西亞廠",
+    "url": "https://ase.aseglobal.com/ch/about-ase/manufacturing-facilities/ase-malaysia/",
+    "date": "2026-12-23",
+    "tier": "公司與新聞"
+  },
+  "bnext-ase": {
+    "title": "數位時代：日月光高雄仁武與六座新廠同步開建",
+    "url": "https://www.bnext.com.tw/article/90595/ase-renwu",
+    "date": "2026-04",
+    "tier": "公司與新聞"
+  },
+  "moneydj-ase-cowos": {
+    "title": "MoneyDJ：傳日月光首條 CoWoS 落腳高雄",
+    "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=73a9bb96-969a-4a3a-8757-726af1e984e5",
+    "date": "2026",
+    "tier": "公司與新聞"
+  },
+  "technews-k28": {
+    "title": "科技新報：日月光 K28 廠動土",
+    "url": "https://finance.technews.tw/2024/10/09/ase-k28-automated-smart-factory-breaks-ground",
+    "date": "2024-10-09",
+    "tier": "公司與新聞"
+  },
+  "technews-ase-luzhu": {
+    "title": "科技新報：日月光路竹廠千億布局擴大先進封裝",
+    "url": "https://finance.technews.tw/2026/11/13/ase-technology-group-makes-its-first-foray-into-the-science-park",
+    "date": "2026-11-13",
+    "tier": "公司與新聞"
+  },
+  "udn-ase-land": {
+    "title": "經濟日報：日月光租下南科高雄園區近 1.7 萬坪土地",
+    "url": "https://money.udn.com/money/story/5710/9939802",
+    "date": "2026-12-14",
+    "tier": "公司與新聞"
+  },
+  "udn-ase-renwu": {
+    "title": "經濟日報：日月光仁武新廠動土，投資 2,489 億元",
+    "url": "https://money.udn.com/money/story/5612/9889235",
+    "date": "2026-11-19",
+    "tier": "公司與新聞"
+  },
+  "spil-sites": {
+    "title": "矽品：據點",
+    "url": "https://spilglobal.com/About/Locations",
+    "date": "2026-12-23",
+    "tier": "公司與新聞"
+  },
+  "technews-spil-cow": {
+    "title": "科技新報：台積電首度釋單 CoW，傳花落矽品中科廠",
+    "url": "https://technews.tw/2024/08/06/tsmc-cow-spil/",
+    "date": "2024-08-06",
+    "tier": "公司與新聞"
+  },
+  "udn-spil-erlin": {
+    "title": "經濟日報：矽品砸千億，中科二林擴產",
+    "url": "https://money.udn.com/money/story/5612/9855473",
+    "date": "2026-11",
+    "tier": "公司與新聞"
+  },
+  "bnext-spil": {
+    "title": "數位時代：矽品斗六近千億 CoWoS 新廠動土",
+    "url": "https://www.bnext.com.tw/article/91825/spil-douliu-cowos-new-fab",
+    "date": "2026-08-12",
+    "tier": "公司與新聞"
+  },
+  "ctee-spil-innolux": {
+    "title": "工商時報：群創南科二廠賣給矽品",
+    "url": "https://www.ctee.com.tw/news/20260325700187-439901",
+    "date": "2026-03-25",
+    "tier": "公司與新聞"
+  },
+  "vlsi-spil": {
+    "title": "VLSI：日月光投控與矽品廠區盤點",
+    "url": "",
+    "date": "2026-12-02",
+    "tier": "分析與評論（可信度較低）",
+    "private": true
+  },
+  "cna-spil-nvda": {
+    "title": "中央社：矽品與輝達簽多年擴產計畫，先進封裝增至 3 倍",
+    "url": "https://www.cna.com.tw/news/afe/202611180038.aspx",
+    "date": "2026-11-18",
+    "tier": "公司與新聞"
+  },
+  "wantrich-osat": {
+    "title": "旺得富：台積電 CoWoS 拚 22 萬片，封測廠同步擴產",
+    "url": "https://wantrich.chinatimes.com/news/20261008900006-420101",
+    "date": "2026-10-08",
+    "tier": "公司與新聞"
+  },
+  "technews-ap-2026": {
+    "title": "科技新報：2026 年先進封裝產能預估",
+    "url": "https://technews.tw/2026/01/05/advanced-semiconductor-packaging-will-become-an-investment-focus-in-2026/",
+    "date": "2026-01-05",
+    "tier": "公司與新聞"
+  },
+  "unimicron-factory": {
+    "title": "台灣工廠資訊網：欣興光復一廠",
+    "url": "https://f.twincn.com/item.aspx?no=04001162",
+    "date": "2026-12-23",
+    "tier": "公司與新聞"
+  },
+  "unimicron-yangmei": {
+    "title": "台灣工廠資訊網：欣興楊梅廠",
+    "url": "https://f.twincn.com/item.aspx?no=68004017",
+    "date": "2026-12-23",
+    "tier": "公司與新聞"
+  },
+  "uptogo-unimicron": {
+    "title": "UpToGo：欣興電子有哪些廠",
+    "url": "https://uptogo.com.tw/%E5%95%86%E6%A5%AD/%E7%B6%93%E7%87%9F%E7%AD%96%E7%95%A5/%E6%AC%A3%E8%88%88%E9%9B%BB%E5%AD%90%E6%9C%89%E5%93%AA%E4%BA%9B%E5%BB%A0%EF%BC%9F/",
+    "date": "2026",
+    "tier": "分析與評論（可信度較低）"
+  },
+  "cnyes-abf3": {
+    "title": "鉅亨網：欣興、南電、景碩大尺寸載板比較",
+    "url": "https://news.cnyes.com/news/id/6621687",
+    "date": "2026",
+    "tier": "分析與評論（可信度較低）"
+  },
+  "moneydj-abf": {
+    "title": "MoneyDJ：AI 載板擴產戰線拉至 2030",
+    "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=22d6db1e-9b1e-43f5-b20c-1573b89bea5b",
+    "date": "2026",
+    "tier": "公司與新聞"
+  },
+  "ctee-kinsus": {
+    "title": "工商時報：景碩 ABF 擴產，資本支出拉升",
+    "url": "https://www.ctee.com.tw/news/20260915700227-439901",
+    "date": "2026-09-15",
+    "tier": "公司與新聞"
+  },
+  "nypcb-sites": {
+    "title": "南電：廠房位置",
+    "url": "https://www.nanyapcb.com.tw/nypcb/chinese/AboutNanYaPCB/Locations/Location",
+    "date": "2026-12-23",
+    "tier": "公司與新聞"
+  },
+  "ctee-nypcb": {
+    "title": "工商時報：南電砸 468 億元興建高階載板廠",
+    "url": "https://www.ctee.com.tw/news/20260806701766-430503",
+    "date": "2026-08-06",
+    "tier": "公司與新聞"
+  },
+  "fugle-zdt": {
+    "title": "富果：臻鼎法說會重點（2026-06-11）",
+    "url": "https://blog.fugle.tw/post/earnings-call-4958-2026-06-11",
+    "date": "2026-06-11",
+    "tier": "分析與評論（可信度較低）"
+  },
+  "sohu-leading": {
+    "title": "搜狐：禮鼎深圳寶安二園動工",
+    "url": "https://www.sohu.com/a/1078478180_122634453",
+    "date": "2026-09-20",
+    "tier": "分析與評論（可信度較低）"
+  },
+  "vocus-abf5": {
+    "title": "方格子：ABF 載板五家擴產整理",
+    "url": "https://vocus.cc/article/6ad6cefffd897800019a8b71",
+    "date": "2026-10-20",
+    "tier": "分析與評論（可信度較低）"
+  },
+  "vocus-abf4": {
+    "title": "方格子：ABF 載板四家台廠比較",
+    "url": "https://vocus.cc/article/6acf5734fd89780001986e39",
+    "date": "2026-10",
+    "tier": "分析與評論（可信度較低）"
+  },
+  "mpbx-substrate": {
+    "title": "MPBX：NVIDIA 載板產能與 Ibiden、三星電機、欣興",
+    "url": "https://www.mpbxchange.com/research/nvidia-substrate-capacity-ibiden-unimicron-samsung",
+    "date": "2026-11-01",
+    "tier": "分析與評論（可信度較低）"
+  },
+  "toms-abf": {
+    "title": "Tom's Hardware：2026 年 ABF 載板供應現況",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-abf-substrates-in-data-center-silicon-in-2026-solving-the-supply-crunch-and-material-wall-beneath-every-ai-accelerator",
+    "date": "2026-09-10",
+    "tier": "公司與新聞"
+  },
+  "ibiden-sites": {
+    "title": "Ibiden：日本據點",
+    "url": "https://www.ibiden.com/company/profile/globalization-japan-ibiden/",
+    "date": "2026-12-23",
+    "tier": "公司與新聞"
+  },
+  "shinko-sites": {
+    "title": "新光電氣：據點一覽",
+    "url": "https://www.shinko.co.jp/corporate/branch/",
+    "date": "2026-12-23",
+    "tier": "公司與新聞"
+  },
+  "shinko-meti": {
+    "title": "新光電氣：日本關東經濟產業局簡報（各廠產品）",
+    "url": "https://www.kanto.meti.go.jp/seisaku/iot_robot/digital_industry/data/6_260206shinko.pdf",
+    "date": "2026-02-06",
+    "tier": "公司與新聞"
+  },
+  "ats-sites": {
+    "title": "AT&S：全球據點",
+    "url": "https://ats.net/en/company/ats-worldwide/",
+    "date": "2026-12-23",
+    "tier": "公司與新聞"
+  },
+  "ats-kulim": {
+    "title": "AT&S：擴建居林廠",
+    "url": "https://ats.net/en/press/ats-expands-kulim-site-to-support-long-term-customer-demand-and-deepen-strategic-technology-partnerships/",
+    "date": "2026-06-15",
+    "tier": "公司與新聞"
+  },
+  "uanalyze-cowos": {
+    "title": "優分析：CoWoS 上修機會與各廠月產能",
+    "url": "https://uanalyze.com.tw/articles/9531755299",
+    "date": "2026-09-15",
+    "tier": "分析與評論（可信度較低）"
+  },
   "atlaspcb": {
     "title": "AtlasPCB：TSMC CoPoS and CoWoS capacity",
     "url": "https://www.atlaspcb.com/news/news-tsmc-copos-cowos-advanced-packaging-capacity-2026/",
