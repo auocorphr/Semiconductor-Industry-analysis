@@ -45,6 +45,7 @@ python3 -m http.server 8000
 | `data/packaging.json` | CoWoS 產能區間、客戶配置、CoPoS 進度 |
 | `data/supply-chain.json` | 供應鏈環節與廠商 |
 | `data/value-chain.json` | 產業價值鏈的環節、代表廠商、切入點對應（entry 對到 company.json 的 entryPoints id） |
+| `data/cpo.json` | CPO 分頁：九個環節、時程、風險；`focus` 是單一廠商焦點圖解（目前為大立光），`routes` 是光路圖、`tracks` 是進度對照、`cards` 是文字說明 |
 | `data/company.json` | 公司現況、切入點評分（fit／value 為 0–100）、風險、追蹤清單 |
 | `data/skills.json` | 技能津貼頁的大類、單一技能、英文名（en，可省略）、說明與 104 搜尋關鍵字（kw）（技能 id 請勿更改；刪除舊技能時，在 replaced 寫上「舊 id: 新 id」，分享連結與瀏覽器裡的勾選都靠 id 對應） |
 | `data/sources.json` | 來源清單，其他檔案用 id 引用 |

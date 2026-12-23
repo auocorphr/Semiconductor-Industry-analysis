@@ -396,3 +396,38 @@ footer { max-width: 1180px; margin: 0 auto; padding: 24px 16px 40px; color: var(
 .cpo-timeline li::before { content: ""; position: absolute; left: -7px; top: 13px; width: 12px; height: 12px; border-radius: 50%; background: var(--s1); border: 2px solid var(--bg); }
 .cpo-when { font-weight: 700; color: var(--s1); font-variant-numeric: tabular-nums; }
 @media (max-width: 520px) { .cpo-timeline li { grid-template-columns: 1fr; gap: 2px; } }
+
+/* CPO 廠商焦點圖解：--c 環節、--n 跨幾格、--l 路線；手機版行列對調 */
+.fx-grid { display: grid; grid-template-columns: 116px repeat(4, minmax(0, 1fr)); gap: 12px 26px; margin-top: 12px; }
+.fx-grid > * { grid-column: calc(var(--c) + 1) / span var(--n); grid-row: var(--l); }
+.fx-label { display: flex; flex-direction: column; justify-content: center; line-height: 1.4; }
+.fx-node { position: relative; display: flex; flex-direction: column; justify-content: center; text-align: center; padding: 12px 8px; border: 1.5px solid var(--axis); border-radius: 10px; background: var(--surface-2); line-height: 1.45; }
+.fx-node:not(:has(+ .fx-label, + .fx-rel))::after { content: "→"; position: absolute; left: 100%; top: 50%; width: 26px; transform: translateY(-50%); text-align: center; color: var(--text-2); font-weight: 700; }
+.fx-step { font-size: 12px; color: var(--text-2); }
+.fx-who { font-size: 13px; }
+.fx-largan { --m: var(--s1); }
+.fx-company { --m: var(--s2); }
+.fx-node.fx-largan, .fx-node.fx-company { border: 2.5px solid var(--m); background: color-mix(in srgb, var(--m) 13%, var(--surface)); }
+.fx-node.fx-largan .fx-who, .fx-node.fx-company .fx-who { font-size: 17px; font-weight: 700; }
+.fx-rel { display: flex; flex-direction: column; align-items: center; text-align: center; font-size: 13px; line-height: 1.45; padding: 2px 4px; }
+.fx-rel b::before, .fx-rel b::after { content: "↕"; margin: 0 6px; }
+.fx-rel-vs b { color: var(--hi); }
+.fx-rel-link b { color: var(--s1); }
+.fx-rel span { color: var(--text-2); }
+.fx-time { gap: 8px; }
+.fx-period { font-size: 13px; font-weight: 700; color: var(--text-2); text-align: center; border-bottom: 2px solid var(--border); padding-bottom: 4px; }
+.fx-bar { display: grid; place-items: center; text-align: center; font-size: 13px; line-height: 1.45; padding: 9px 8px; border-radius: 8px; border: 1px solid color-mix(in srgb, var(--m) 45%, var(--surface)); background: color-mix(in srgb, var(--m) 13%, var(--surface)); }
+.fx-bar.key { border: 2.5px solid var(--m); font-weight: 700; }
+.fx-more { margin-top: 12px; }
+.fx-more summary { cursor: pointer; color: var(--s1); margin-bottom: 10px; }
+@media (max-width: 700px) {
+  .fx-grid { grid-template-columns: 1fr 1fr; gap: 24px 12px; }
+  .fx-grid > * { grid-row: calc(var(--c) + 1) / span var(--n); grid-column: var(--l); }
+  #cpo-routes > * { grid-column: calc((var(--l) + 1) / 2); }
+  #cpo-routes > .fx-rel { grid-column: 1 / -1; grid-row: calc(6 + var(--i)); }
+  #cpo-routes > .fx-rel b::before, #cpo-routes > .fx-rel b::after { content: "↔"; }
+  .fx-node:not(:has(+ .fx-label, + .fx-rel))::after { content: "↓"; left: 0; top: 100%; width: 100%; height: 24px; line-height: 24px; transform: none; }
+  .fx-label { text-align: center; }
+  .fx-time { grid-template-columns: 62px 1fr 1fr; gap: 8px; }
+  .fx-period { text-align: left; border-bottom: 0; align-self: center; }
+}

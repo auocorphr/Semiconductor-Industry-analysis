@@ -212,6 +212,31 @@
     "date": "2025-03-18",
     "tier": "CPO 與矽光子"
   },
+  "cna-largan-fau": {
+    "title": "中央社：大立光衝刺 CPO，FA 通過認證、FAU 拚明年量產",
+    "url": "https://www.cna.com.tw/news/afe/202610080326.aspx",
+    "date": "2026-10-08",
+    "tier": "CPO 與矽光子"
+  },
+  "ctee-largan-fau": {
+    "title": "工商時報：大立光林恩平談 CPO FAU，2027 下半年量產出貨",
+    "url": "https://www.ctee.com.tw/news/20261008702099-430201",
+    "date": "2026-10-08",
+    "tier": "CPO 與矽光子"
+  },
+  "ctee-largan-expand": {
+    "title": "工商時報：FAU 驗證，大立光逐步擴產",
+    "url": "https://www.ctee.com.tw/news/20261206700041-439901",
+    "date": "2026-12-06",
+    "tier": "CPO 與矽光子"
+  },
+  "bnext-microled": {
+    "title": "數位時代：Micro LED CPO 概念股整理",
+    "url": "",
+    "date": "2026-10-19",
+    "tier": "CPO 與矽光子",
+    "private": true
+  },
   "taipeitimes-az-p5": {
     "title": "Taipei Times：台積電重申對美投資 US$2,650 億（P5 動土）",
     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868958",

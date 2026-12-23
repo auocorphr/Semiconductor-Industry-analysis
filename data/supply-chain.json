@@ -9,6 +9,7 @@
   { "segment": "切割、研磨、雷射", "stage": "先進封裝", "global": ["DISCO"], "taiwan": ["鈦昇"], "relevance": "中", "reason": "" },
   { "segment": "封裝材料與抗翹曲", "stage": "材料", "global": [], "taiwan": ["晶化科技", "山太士", "碩正"], "relevance": "中", "reason": "" },
   { "segment": "載板（ABF）", "stage": "載板", "global": ["Ibiden", "Shinko"], "taiwan": ["欣興"], "relevance": "高", "reason": "玻璃基板為下一代替代" },
+  { "segment": "光纖陣列與光學耦合（CPO）", "stage": "先進封裝", "global": ["SENKO", "康寧", "住友電工"], "taiwan": ["大立光（FAU，2027 下半年量產）", "上詮", "波若威"], "relevance": "高", "reason": "大立光做光纖耦合端，公司做 Micro LED 發光端模組，環節互補；技術路線互相競爭" },
   { "segment": "封測代工（OSAT）", "stage": "後段封測", "global": ["Amkor"], "taiwan": ["日月光", "力成"], "relevance": "高", "reason": "力成 3 年投入超過 500 億元擴面板級封裝" },
   { "segment": "測試", "stage": "後段封測", "global": [], "taiwan": ["鴻勁", "漢測", "致茂"], "relevance": "低", "reason": "" },
   { "segment": "面板級封裝（FOPLP）", "stage": "先進封裝", "global": [], "taiwan": ["群創（已量產）", "公司（開發中）"], "relevance": "直接競爭", "reason": "群創 FOPLP 月產能約 1,000 至 2,000 片（約 70 公分見方），已出貨低軌衛星射頻晶片" }
