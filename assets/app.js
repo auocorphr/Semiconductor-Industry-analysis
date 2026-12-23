@@ -370,7 +370,17 @@
       e.currentTarget.setAttribute('aria-pressed', on);
       $$('#cpo-flow .cpo-stage').forEach((el) => { el.hidden = on && el.dataset.fit === '低'; });
     });
-    if (c.focus && $('#cpo-focus')) {
+    if (c.focus && $('#cpo-routes')) {
+      // 圖解：step／span 是第幾個環節，lane 是第幾條路線；電腦版橫排、手機版直排由 CSS 決定
+      const at = (step, span, lane) => `style="--c:${step};--n:${span || 1};--l:${lane}"`;
+      $('#cpo-routes').innerHTML = c.focus.routes.map((r, i) => `
+        <div class="fx-label" ${at(0, 1, i * 2 + 1)}><b>${esc(r.name)}</b><span class="small muted">${esc(r.note)}</span></div>`
+        + r.nodes.map((n) => `<div class="fx-node ${n.mark ? 'fx-' + esc(n.mark) : ''}" ${at(n.step, n.span, i * 2 + 1)}>
+          <span class="fx-step">${esc(n.label)}</span><b>${esc(n.name)}</b><span class="fx-who">${esc(n.who)}</span></div>`).join('')).join('')
+        + c.focus.relations.map((r, i) => `<div class="fx-rel fx-rel-${esc(r.kind)}" style="--c:${r.step};--n:${r.span || 1};--l:2;--i:${i}"><b>${esc(r.title)}</b><span>${esc(r.body)}</span></div>`).join('');
+      $('#cpo-tracks').innerHTML = c.focus.periods.map((p, i) => `<div class="fx-period" ${at(i + 1, 1, 1)}>${esc(p)}</div>`).join('')
+        + c.focus.tracks.map((t, i) => `<div class="fx-label" ${at(0, 1, i + 2)}><b>${esc(t.name)}</b></div>`
+          + t.bars.map((b) => `<div class="fx-bar fx-${esc(t.mark)}${b.key ? ' key' : ''}" ${at(b.step, b.span, i + 2)}>${esc(b.text)}</div>`).join('')).join('');
       $('#cpo-focus-title').textContent = c.focus.title;
       $('#cpo-focus-lede').textContent = c.focus.lede;
       $('#cpo-focus').innerHTML = c.focus.cards.map((f) => `

@@ -255,6 +255,50 @@
   "focus": {
     "title": "大立光在 CPO 的位置，以及與公司的關係",
     "lede": "大立光負責把光精準送進光纖（第 5 環節），公司做的是 Micro LED 發光端的模組整合。兩者目前互補多於競爭，真正的競爭在技術路線。",
+    "routes": [
+      {
+        "name": "雷射矽光子路線",
+        "note": "目前主流",
+        "nodes": [
+          { "step": 1, "label": "發光", "name": "外部雷射", "who": "聯亞、Lumentum 等" },
+          { "step": 2, "label": "光引擎", "name": "PIC／EIC 堆疊", "who": "台積電 COUPE" },
+          { "step": 3, "label": "送進光纖", "name": "FA／FAU 耦合", "who": "大立光", "mark": "largan" },
+          { "step": 4, "label": "傳輸", "name": "光纖", "who": "連到其他設備" }
+        ]
+      },
+      {
+        "name": "Micro LED 路線",
+        "note": "尚未成為主流",
+        "nodes": [
+          { "step": 1, "span": 3, "label": "發光、驅動、光學耦合", "name": "Micro LED 光學模組", "who": "公司", "mark": "company" },
+          { "step": 4, "label": "傳輸", "name": "光纖", "who": "約 10 公尺內" }
+        ]
+      }
+    ],
+    "relations": [
+      { "kind": "vs", "step": 1, "span": 2, "title": "路線競爭", "body": "短距離互連，客戶可能只選一條" },
+      { "kind": "link", "step": 3, "title": "可能合作", "body": "耦合環節相鄰；也可能重疊" }
+    ],
+    "periods": ["2026 下半年", "2027 上半年", "2027 下半年", "2028 年以後"],
+    "tracks": [
+      {
+        "name": "大立光", "mark": "largan",
+        "bars": [
+          { "step": 1, "text": "FA 通過一家客戶認證" },
+          { "step": 2, "text": "第二季底建好 FAU 產線" },
+          { "step": 3, "text": "FAU 量產", "key": true },
+          { "step": 4, "text": "依需求擴產；多排 FA 專案" }
+        ]
+      },
+      {
+        "name": "公司", "mark": "company",
+        "bars": [
+          { "step": 1, "text": "模組已送樣" },
+          { "step": 2, "span": 2, "text": "客戶驗證、技術開發" },
+          { "step": 4, "text": "技術預估成熟", "key": true }
+        ]
+      }
+    ],
     "cards": [
       {
         "title": "位置：光纖耦合端",
