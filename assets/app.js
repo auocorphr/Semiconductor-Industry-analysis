@@ -370,6 +370,12 @@
       e.currentTarget.setAttribute('aria-pressed', on);
       $$('#cpo-flow .cpo-stage').forEach((el) => { el.hidden = on && el.dataset.fit === '低'; });
     });
+    if (c.focus && $('#cpo-focus')) {
+      $('#cpo-focus-title').textContent = c.focus.title;
+      $('#cpo-focus-lede').textContent = c.focus.lede;
+      $('#cpo-focus').innerHTML = c.focus.cards.map((f) => `
+        <div class="card"><h3>${esc(f.title)} <span class="badge">${esc(f.tag)}</span></h3><p style="margin:0 0 8px">${esc(f.body)}</p><span class="small muted">${links(f.sources)}</span></div>`).join('');
+    }
     $('#cpo-entries').innerHTML = c.entries.map((e) => `
       <div class="card"><h3>${esc(e.title)} <span class="badge${e.level === '高' ? ' hi' : ''}">${esc(e.when)}</span></h3><p style="margin:0">${esc(e.body)}</p></div>`).join('');
     $('#cpo-timeline').innerHTML = c.timeline.map((t) => `

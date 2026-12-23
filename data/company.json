@@ -15,7 +15,7 @@
     { "id": "copos", "name": "CoPoS 面板級 RDL 加工", "fit": 80, "value": 74, "timing": "2028–29", "priority": true,
       "advantage": "面板線天生是方形大板，黃光、濕製程、搬送經驗可移植；試產線規格與 CoPoS 傳聞尺寸一致", "barrier": "台積電傾向自建且供應鏈保密；半導體級潔淨度與線寬需升級", "competitors": "台積電自建、日月光、力成、群創" },
     { "id": "cpo", "name": "Micro LED 光通訊 CPO", "fit": 42, "value": 82, "timing": "2028+", "priority": false,
-      "advantage": "Micro LED 巨量轉移與光學耦合；集團內光源與材料夥伴配合", "barrier": "台積電、博通的 CPO 2026–2027 已先行；技術路線未定", "competitors": "台積電 COUPE、博通、光通訊元件廠" },
+      "advantage": "Micro LED 巨量轉移與光學耦合；集團內光源與材料夥伴配合", "barrier": "台積電、博通的 CPO 2026–2027 已先行；技術路線未定，大立光董事長公開看淡 Micro LED 方案（耗電與尺寸）", "competitors": "台積電 COUPE、博通、光通訊元件廠；大立光（FAU）屬互補環節，但支持不同技術路線" },
     { "id": "fab", "name": "舊世代線廠房活化", "fit": 88, "value": 33, "timing": "2027", "priority": false,
       "advantage": "廠房、水電與無塵室現成，可縮短擴產約 3 年的建廠時間（中科廠已售出即為例證）", "barrier": "一次性收益，無持續技術區隔", "competitors": "群創（已出售台南廠房給台積電）" },
     { "id": "equip", "name": "大板搬送、檢測、廠務服務", "fit": 69, "value": 18, "timing": "2027", "priority": false,
